@@ -8,7 +8,7 @@ there we defined a key map (with a single key) where:
 
 **-encBtn** is the pin used for the button, minus sign means we use a pull-up and therefor the button connects to ground.
 
-menu::enterCode is the code returned by the stream when the button is pressed and it is defined in menu.cpp along with the other keys:
+**menu::enterCode** is the code returned by the stream when the button is pressed and it is defined in menu.cpp along with the other keys:
 
     char menu::escCode='/';
     char menu::enterCode='*';
