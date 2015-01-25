@@ -6,7 +6,7 @@ there is a clue on the encoder initialization, the actual encoder has a a single
 
 there we defined a key map (with a single key) where:
 
--encBtn is the pin used for the button, minus sign means we use a pull-up and therefor the button connects to ground.
+**-encBtn** is the pin used for the button, minus sign means we use a pull-up and therefor the button connects to ground.
 
 menu::enterCode is the code returned by the stream when the button is pressed and it is defined in menu.cpp along with the other keys:
 
@@ -16,7 +16,7 @@ menu::enterCode is the code returned by the stream when the button is pressed an
     char menu::downCode='-';
 
 a buttons only map would look like this:
-keyMap encBtn_map[]={{-enterPin,menu::enterCode},{-upPin,menu::upCode},...};
+    keyMap encBtn_map[]={{-enterPin,menu::enterCode},{-upPin,menu::upCode},...};
 
 where enterPin, upPin,... and others should be defined somewhere in your code or directly on the array.
 
