@@ -16,6 +16,7 @@ there we defined a key map (with a single key) where:
     char menu::downCode='-';
 
 a buttons only map would look like this:
+
     keyMap encBtn_map[]={
       {-enterPin,menu::enterCode},
       {-upPin,menu::upCode},
