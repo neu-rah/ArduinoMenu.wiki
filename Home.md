@@ -5,6 +5,7 @@ This library is divided in parts to be included on your project as needed, this 
 The code is quite direct to lower the resource profile.
 
   1 - The menu system does not store status variables, instead it uses references to variableas already in your code, this makes integration easiers and avoids translations and extra functions.
+
   2 - However some variables are used by the menu system, like cursor characters to be used on several cases, as well as keycodes to be used as actions (ie Enter=13). this variables can be changed directly (todo: use conditional defines)
 
 
