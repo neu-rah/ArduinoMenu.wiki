@@ -1,6 +1,6 @@
 ### Menu library basics
 
-This library is divided in parts to be included on your project as needed, this is a way of minimizing system resource usage.
+This library is divided in parts to be included on your project as needed, this is a way of minimizing system resource usage. Be sure to include the needed parts.
 
 The code is quite direct to lower the resource profile.
 
