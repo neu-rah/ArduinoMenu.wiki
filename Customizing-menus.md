@@ -21,7 +21,7 @@ In some displays you can even customize the shape of some characters, and this i
 
 ## Functionality access
 
-**Redrawing*
+**Redrawing**
 
 redraw function is available from the menuOut class and also from menu class with different implementations.
 only one of them needs to be called.
