@@ -21,7 +21,7 @@ In some displays you can even customize the shape of some characters, and this i
 
 ## Functionality access
 
-Redrawing
+**Redrawing*
 
 redraw function is available from the menuOut class and also from menu class with different implementations.
 only one of them needs to be called.
@@ -35,6 +35,11 @@ redraw examples:
     lcd.redraw();//signal this device to redraw menu on next poll
     mainMenu.redraw(out,in,true);//force an imediate redraw on selected device
     
+**Focus**
+
+Setting the hilited menu/option. If no previous menu is provided then the menu will exit to the main menu.
+    inline void focus(int idx,menu *prev=NULL)
+
 Focus examples:
     subMenu.focus(1);//set focus to subMenu options index 1 (zero based)
 
