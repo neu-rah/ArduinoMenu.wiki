@@ -28,7 +28,7 @@ getting the current navigation position:
     menuNode::activeMenu;// is the current menu
     menuNode::activeMenu->sel;// is the index of selected option (hilited), zero based
 
-**Redrawing**
+**Redraw**
 
 redraw function is available from the menuOut class and also from menu class with different implementations.
 only one of them needs to be called.
