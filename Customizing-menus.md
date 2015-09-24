@@ -23,11 +23,19 @@ In some displays you can even customize the shape of some characters, and this i
 
 Redrawing
 
+redraw function is available from the menuOut class and also from menu class with different implementations.
+only one of them needs to be called.
+
+menu redraw
+    inline void redraw(menuOut& p,Stream& c,bool canExit=false)
+device redraw
+    inline void redraw()
+
+redraw examples:
     lcd.redraw();//signal this device to redraw menu on next poll
     mainMenu.redraw(out,in,true);//force an imediate redraw on selected device
     
-Focus
-
+Focus examples:
     subMenu.focus(1);//set focus to subMenu options index 1 (zero based)
 
 the focus function should be folowed by a redraw signal/request
