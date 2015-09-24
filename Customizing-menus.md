@@ -57,3 +57,9 @@ Focus examples:
     subMenu.focus(1);//set focus to subMenu options index 1 (zero based)
 
 the focus function should be folowed by a redraw signal/request
+
+**canExit**
+
+This parameter (when used) refers to the need of drawing an exit option (and exit the menu to the previous one).
+It makes no sense to be used on the main menu because it only refers to the draw, and using it will not exit the main menu as it is conatntly polled by a cycle.
+The only way of exiting a main menu is to stop calling its **poll** function.
