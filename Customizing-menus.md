@@ -31,7 +31,7 @@ getting the current navigation position:
 **Redraw**
 
 redraw function is available from the menuOut class and also from menu class with different implementations.
-only one of them needs to be called.
+Only one of them needs to be called. When calling on menu the effect is imediate, over menuOut it will posted for next poll.
 
 menu redraw
 
