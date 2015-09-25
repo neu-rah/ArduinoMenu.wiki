@@ -4,8 +4,8 @@ It's a bit harder to code but provides cleaner error messages.
 
     /////////////////////////////////////////////////////////////////////////
     // MENU DEFINITION WITHOUT MACROS
-    prompt sub1("LED On",ledOn);
-    prompt sub2("LED Off",ledOff);
+    prompt sub1("On",ledOn);
+    prompt sub2("Off",ledOff);
     prompt* subMenuData[]={&sub1,&sub2};
     menu subMenu("Sub-menu",2,subMenuData);
     
