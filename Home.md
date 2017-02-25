@@ -1,5 +1,5 @@
 
-#ArduinoMenu Library 3.x
+#ArduinoMenu Library 3.x Wiki
 
 ## Menu library basics
 
