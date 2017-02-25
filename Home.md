@@ -97,7 +97,7 @@ Unless of course you define some other interrupt driven method that calls the me
 
 menu execution/iteration is done by using some API functions
 
-One of this functions must be called regularly because the system just verifies the if there is available input or output need and returns.
+One of this functions must be called regularly because the system just verifies if there is available input or output need and returns.
 
 ```c+++
 void poll();
