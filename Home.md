@@ -54,7 +54,7 @@ MENU_OUTPUTS(«name»,«MAX_DEPTH»
   [,«output device»]
 );
 
-
+example:
 ```c++
 MENU_OUTPUTS(out,MAX_DEPTH
   ,SERIAL_OUT(Serial)
@@ -83,6 +83,11 @@ NAVROOT(«name»,«menu entry»,«MAX_DEPTH»,«in»,«out»);
 «in» c++ variable name given when defined the list of inputs
 «out» c++ variable name given when defined the output devices list.
 
+example:
+```c++
+NAVROOT(nav,mainMenu,MAX_DEPTH,in,out);
+```
+
 ###menu Execution
 
 The menu system depends on your code to call one of its functions to iterate the system.
@@ -92,7 +97,7 @@ Unless of course you define some other interrupt driven method that calls the me
 
 menu execution/iteration is done by using some API functions
 
-One of this functions must be called regularlly because the system just verifies the if there is available input or output need and returns.
+One of this functions must be called regularly because the system just verifies the if there is available input or output need and returns.
 
 ```c+++
 void poll();
@@ -100,7 +105,7 @@ void poll();
 the most simple and powerful menu execution function,it will deal with all IO driving the menu on a full automated mode.
 
 ```c++
-inline void doInput() {doInput(in);}
+inline void doInput();
 ```
 check inputs list for available data
 
