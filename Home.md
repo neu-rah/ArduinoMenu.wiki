@@ -75,6 +75,14 @@ All navigation is centrally controlled by a navigation root object
 the navigation root object holds the lists of inputs and outputs as well as a list layer navigation status used to navigate down on sub-menus and to preserve status when we navigate back.
 Because this menu avoids dynamic memory allocation, we need to tell beforehand the maximum nested depth level, any sub-menu or choice/select field must count as one depth layer.
 
+NAVROOT(«name»,«menu entry»,«MAX_DEPTH»,«in»,«out»);
+
+«name» is the c++ variable name to hold this navigation object (class navRoot instance), you can latter refer to this or call members functions of this object.
+«menu entry» - the c++ variable name given to a menu that you want to be the main or entry level for this navigation.
+«MAX_DEPTH» - integer specifying the maximum navigation depth
+«in» c++ variable name given when defined the list of inputs
+«out» c++ variable name given when defined the output devices list.
+
 ###menu Execution
 
 The menu system depends on your code to call one of its functions to iterate the system.
