@@ -1,8 +1,12 @@
 #class outputsList
 
-Specifies a set ou output devices to construct a root navigation object.
+Specifies a set of output devices to construct a root navigation object.
 
-Most of this function members need not be called by the user.
+The menu system supports simultaneous output to a list of devices, allowing technical or debug alternatives.
+
+Most of this function members need not be called by the user, unless of course the user wishes to use the output driver to display messages or clear the screen.
+
+Because some devices require multiple pass drawing, messages are better handled by **alert**, see navRoot object.
 
 For headless menu (no output devices) we can use a zero length list for device output
 
