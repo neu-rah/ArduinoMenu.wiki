@@ -6,7 +6,7 @@ This class serves as a base for menu output devices. It is derived from system's
 
 ###enum styles
 
-describes the output device attributes and or capabilities
+describes the output device attributes and or capabilities. Styles are binary masks and can be combined.
 
 * **none** use default
 * **redraw** device uses multiple pass redraw (ex: U8Glib 1)
