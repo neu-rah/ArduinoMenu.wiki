@@ -18,7 +18,7 @@ describes the output device attributes and or capabilities
 ###enum fmtParts 
 
 Enumerates drawing parts for use in wrapping clients, as the web interface used by ESP8266.
-The driver or formatter functions will be called on star and end of eac part, and parts are wrapped starting with a fmtPanel at root.
+The driver or format function will be called on start and end of each part, parts are wrapped starting with a fmtPanel at root.
 
 **_parts:_**
 
