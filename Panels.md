@@ -21,7 +21,7 @@ The current menu used panel is between the history and the preview.
 
 public data members:
 
-**const panel* panels** an array o __panel__ structures.
+**const panel* panels** an array of __panel__ structures.
 
 **navNode** nodes** some ram space for dynamic navigation data, basically what node is at what panel. This is static allocated and delivered here for usage. MENU_OUTPUTS Macro automates this construction.
 
