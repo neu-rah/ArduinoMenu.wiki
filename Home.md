@@ -88,8 +88,6 @@ example:
 NAVROOT(nav,mainMenu,MAX_DEPTH,in,out);
 ```
 
-**NO_INPUTS_NAV** and **NO_OUTPUTS_NAV** can be used for programmatic or headless menus (v3.0.8)
-
 ###menu Execution
 
 The menu system depends on your code to call one of its functions to iterate the system.
