@@ -23,7 +23,7 @@ public data members:
 
 **const panel* panels** an array of __panel__ structures.
 
-**navNode** nodes** some ram space for dynamic navigation data, basically what node is at what panel. This is static allocated and delivered here for usage. MENU_OUTPUTS Macro automates this construction.
+__navNode** nodes__ some ram space for dynamic navigation data, basically what node is at what panel. This is static allocated and delivered here for usage. MENU_OUTPUTS Macro automates this construction.
 
 **const idx_t sz** number of panels
 
