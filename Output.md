@@ -17,7 +17,7 @@ The current menu used panel is between the history and the preview.
 
 ##Panels list
 
-###class panelsList {
+###class panelsList
 
 public data members:
 
