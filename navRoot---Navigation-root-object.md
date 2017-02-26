@@ -3,14 +3,23 @@
 ##public data members
 
 **outputsList &out** list of available outputs (can be *NULL)
+
 **Stream& in** list of inputs (can be *NULL)
+
 **navNode* path** hold information for each navigation step, entering a sub-menu or choice/select field
+
 **const idx_t maxDepth** hold max depth used to construct this navigation control
+
 **idx_t level** active navigation level, use this to index on __**path[level]**__
+
 **bool suspended=false** suspension status, when suspended polling will result on a suspension function being called. The menu system auto-suspends when exiting from the navigation root
+
 **bool showTitle=true** when true show menu title on top line if devices has more than one line.
+
 **idleFunc idleTask=inaction** what to do when menu exits
+
 **idleFunc sleepTask=NULL** user task when suspending menu
+
 **navTarget* navFocus=NULL** shortcut for the current input target (selected element)
 
 ##constructing
