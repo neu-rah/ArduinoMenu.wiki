@@ -33,15 +33,17 @@ A depth level is any sub-menu or choice/select/toggle field.
 navRoot(menuNode& root,navNode* path,idx_t maxDepth,Stream& in=NO_INPUTS_NAV,outputsList &o=NO_OUTPUTS_NAV)
 ```
 
-**root** menu object for entry level
+where:
 
-**path** array of navigation level controllers (size maxDepth)
+  **root** menu object for entry level
 
-**maxDepth** max. navigation path depth
+  **path** array of navigation level controllers (size maxDepth)
 
-**in** inputs control object (can be NO_INPUTS_NAV)
+  **maxDepth** max. navigation path depth
 
-**out** outputs control object (can be NO_OUTPUTS_NAV)
+  **in** inputs control object (can be NO_INPUTS_NAV)
+
+  **out** outputs control object (can be NO_OUTPUTS_NAV)
 
 ##public member functions
 
