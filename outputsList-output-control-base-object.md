@@ -1,6 +1,8 @@
 #class outputsList
 
-most of this function members need not be called by the user
+Specifies a set ou output devices to construct a root navigation object.
+
+Most of this function members need not be called by the user
 
 ##public data member
 
