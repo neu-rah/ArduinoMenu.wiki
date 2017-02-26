@@ -35,7 +35,7 @@ __navNode** nodes__ some ram space for dynamic navigation data, basically what n
 panelsList(const panel panels[],navNode* nodes[],idx_t sz)
 ```
 
-where:
+_where:_
 
   **panels** array of panel structures
 
@@ -83,7 +83,7 @@ outputsList out(NULL,0);
 outputsList(menuOut* const outA[],int n);
 ```
 
-where:
+_where:_
 
   **outA** array of output devices
 
