@@ -1,5 +1,10 @@
 #class navRoot
 
+A central navigation control, automating a menu structure, a list of inputs and a list of outputs.
+This object uses a list of navigation nodes, one for each depth level.
+
+A depth level is any sub-menu or choice/select/toggle field.
+
 ##public data members
 
 **outputsList &out** list of available outputs (can be *NULL)
