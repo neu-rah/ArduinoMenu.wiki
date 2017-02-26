@@ -41,5 +41,7 @@ menuOut(idx_t *topsList,panelsList &pan,styles os=minimalRedraw)
 _where:_
 
 **topsList** ram area for dynamic navigation data with size equal to the number of panels
+
 **pan** a list of panels
+
 **os** output device styles (enum styles)
