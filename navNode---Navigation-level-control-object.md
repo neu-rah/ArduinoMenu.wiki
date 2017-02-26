@@ -11,6 +11,8 @@ navRoot object uses an array of this object with size maxDepth.
 
 **static navRoot* root** navigation root object (experimental), this might change to non static to allow multiple navigation root objects.
 
+##public member functions
+
 **idx_t sz() const** number of menu or selection/choice elements.
 
 **prompt* const * data() const** menu data
