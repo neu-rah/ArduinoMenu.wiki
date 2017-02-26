@@ -2,7 +2,14 @@
 
 Specifies a set ou output devices to construct a root navigation object.
 
-Most of this function members need not be called by the user
+Most of this function members need not be called by the user.
+
+For headless menu (no output devices) we can use a zero length list for device output
+
+example:
+```c++
+outputsList out(NULL,0);
+```
 
 ##public data members
 
