@@ -45,7 +45,7 @@ _where:_
 
 ###Public functions members
 
-void reset(idx_t from=0) clear all panels references to menu nodes
+**void reset(idx_t from=0)** clear all panels references to menu nodes
 
 **const panel operator[](idx_t i) const** get a panel by index
 
