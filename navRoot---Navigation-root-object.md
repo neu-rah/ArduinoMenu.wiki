@@ -7,9 +7,9 @@ A depth level is any sub-menu or choice/select/toggle field.
 
 ##public data members
 
-**outputsList &out** list of available outputs (can be *NULL)
+**outputsList &out** list of available outputs
 
-**Stream& in** list of inputs (can be *NULL)
+**Stream& in** list of inputs
 
 **navNode* path** hold information for each navigation step, entering a sub-menu or choice/select field
 
