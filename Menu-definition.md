@@ -14,9 +14,14 @@ OP("Go!",goFun,enterEvent)
 ```
 
 Creates an 'anonymous' option as a parent's menu element. This option is associated with an action function to be called according to elements mask.
+
 Prompt's are the menu basic structure, all other elements will share its poroperties. That is all can have a title, an action function and an event mask.
-The action function will be called on every event occourence.
+
+The action function will be called on every event occurrence.
+
 The action function can send back some 'result' information to be interpreted by the caller. The meaning of this result depends on the caller and it might ignore it.
+
+It is annonymous because no variable representing this particular option will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
 
 **MENU** - define a menu
 
