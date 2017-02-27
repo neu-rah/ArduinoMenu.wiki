@@ -88,7 +88,7 @@ example:
 NAVROOT(nav,mainMenu,MAX_DEPTH,in,out);
 ```
 
-###menu Execution
+###Menu execution
 
 The menu system depends on your code to call one of its functions to iterate the system.
 So if none is called the menu is not executing any IO and your code is free to use the IO devices.
