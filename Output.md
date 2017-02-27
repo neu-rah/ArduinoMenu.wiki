@@ -1,3 +1,5 @@
+This page describes output objects, see [output initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-output-devices) for more details.
+
 #panels
 
 Menu output devices use a list of panels with at least one defined panel. A panel describes an output area within the output device, it can be a single panel occupying all the device or part of it, leaving some share space, or it may be a list of several panels.
