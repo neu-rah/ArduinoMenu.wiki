@@ -1,3 +1,5 @@
+##Full automated input
+
 Input is normally done by reading a Stream, like the Serial. Menu input drivers are almost all build around the stream functionality, they all have a read and available functions like Serial. So anything that you can transform into a stream can be an input driver, provided that it uses the defined navigation characters.
 
 The library also provides the **_chainStream_** utility to concatenate multiple input streams into a single stream. In this case the next device is only read after the current input is exausted.
@@ -50,4 +52,12 @@ chainStream<0> in(NULL);//<-- this creates a NULL stream
 
 The null stream (never has input) might be useful for programatic menu drive.
 
+##Programatic drive
 
+###Parsed drive
+
+You can drive the menu system by calling the navRoot::doInput function with a navigation character. This is the easy way.
+
+###API driven
+
+Menu system can also be driven by calling navRoot::doCmd function with a navCmd structure. See details on Navigation -> navRoot object
