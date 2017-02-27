@@ -183,6 +183,10 @@ events can be combined like:
 enterEvent | exitEvent
 ```
 
+when forming a mask of allowed event, as when defining menu elements.
+
+They **should not** be combined when sending navigation commands to dispatch.
+
 ## user commands
 
 These commands are for semi-automated mode. User code can call the navigation root with them.
