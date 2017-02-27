@@ -42,6 +42,12 @@ _where:_
 MENU_INPUTS(in,&encStream,&encButton,&Serial);
 ```
 
+You can also use the chainStream utility to generate a NULL stream if you plan to use the system without stream input.
 
+```c++
+chainStream<0> in(NULL);//<-- this creates a NULL stream
+```
+
+The null stream (never has input) might be useful for programatic menu drive.
 
 
