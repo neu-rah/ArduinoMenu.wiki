@@ -36,10 +36,12 @@ a menu object 'id' is statically created and can be refered in your sketch by it
     ,OP("Op C",actionC,enterEvent)
     ,FIELD(test,"Test","%",0,100,10,1,doNothing,noEvent,wrapStyle)
   );
+```
 
-  void setup() {
-    myMenu[2].disable();//example of disabling a menu option
-  }
+disabling an option.
+
+```c++
+myMenu[2].disable();//example of disabling a menu option
 ```
 
 **FIELD** - numeric field for editing and range validate a numeric variable (int, float, double, unsigned int, etc...)
