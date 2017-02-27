@@ -60,4 +60,4 @@ You can drive the menu system by calling the navRoot::doInput function with a na
 
 ###API driven
 
-Menu system can also be driven by calling navRoot::doCmd function with a navCmd structure. See details on Navigation -> navRoot object
+Menu system can also be driven by calling navRoot::doCmd function with a navCmd structure. See details on [Navigation -> navRoot object](https://github.com/neu-rah/ArduinoMenu/wiki/Navigation#class-navroot)
