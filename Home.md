@@ -99,7 +99,7 @@ menu execution/iteration is done by using some API functions
 
 One of this functions must be called regularly because the system just verifies if there is available input or output need and returns.
 
-```c+++
+```c++
 void poll();
 ```
 the most simple and powerful menu execution function,it will deal with all IO driving the menu on a full automated mode.
