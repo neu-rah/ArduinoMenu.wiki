@@ -30,7 +30,7 @@ A depth level is any sub-menu or choice/select/toggle field.
 ##constructing
 
 ```c++
-navRoot(menuNode& root,navNode* path,idx_t maxDepth,Stream& in=NO_INPUTS_NAV,outputsList &o=NO_OUTPUTS_NAV)
+navRoot(menuNode& root,navNode* path,idx_t maxDepth,Stream& in,outputsList &o)
 ```
 
 where:
