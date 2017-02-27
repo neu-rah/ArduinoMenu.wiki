@@ -125,3 +125,47 @@ navRoot object uses an array of this object with size maxDepth.
 **bool changed(const menuOut& out) const** true if current item needs to be drawn on **__out__** device
 
 **prompt& operator[](idx_t i) const** get item by index
+
+##navCmd structure
+
+this structure represents a navigation command, it can be used to call navRoot::doCmd and drive the system programatically.
+
+```c++
+struct navCmd {
+  navCmds cmd;
+  idx_t param;
+  inline navCmd(navCmds cmd):cmd(cmd),param(-1) {}
+  inline navCmd(navCmds cmd,idx_t p):cmd(cmd),param(p) {}
+  inline bool operator==(navCmds n) const {return cmd==n;}
+  inline operator navCmds() const {return cmd;}
+};
+```
+
+where
+
+**cmd** is one of the navCmds listed bellow
+
+**param** is an aux. value to be interpreted/used by the command. The meaning depends only on the command.
+
+**functions:**
+
+**navCmd(navCmds cmd)** construct a navCmd structure
+
+**navCmd(navCmds cmd,idx_t p)** construct a navCmd structure with an aux. value.
+
+**bool operator==(navCmds n)** compare commands
+
+**operator navCmds() const** conversion to raw **navCmd** code when needed
+
+###enum navCmds
+
+* **noCmd** do nothing
+* **escCmd** escape/exit
+* **enterCmd** enter current options
+* **upCmd** move up
+* **downCmd** move down
+* **leftCmd** N/A
+* **rightCmd** N/A
+* **idxCmd** select option by index
+* **scrlUpCmd** N/A
+* **scrlDownCmd** N/A
