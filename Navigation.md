@@ -5,6 +5,10 @@ This object uses a list of navigation nodes, one for each depth level.
 
 A depth level is any sub-menu or choice/select/toggle field.
 
+_example:_
+
+A main menu with some sub-menus and multiple choice fields will have depth 2, provided that the sub-menus are simple (do not have other sub-sub-menus).
+
 ##public data members
 
 **outputsList &out** list of available outputs
