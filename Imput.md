@@ -36,7 +36,7 @@ _where:_
 
 **name** is the new stream name followed by a list of streams
 
-**_ecample:_**
+**_example:_**
 
 ```c++
 MENU_INPUTS(in,&encStream,&encButton,&Serial);
