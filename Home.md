@@ -3,7 +3,11 @@
 
 ## Menu library basics
 
-This library is divided in parts to be included on your project as needed, this is a way of minimizing system resource usage. Be sure to include the needed parts.
+This library is divided in parts to be included on your project as needed, this is a way of minimizing compile time. Be sure to include the needed parts.
+
+Some examples of this wiki refer to some parts like the menu serial output driver. 
+
+Parts are usually in `menuIO/...` folder. So be sure to include the needed parts.
 
 The code is focused on lower resource profile.
 
@@ -13,6 +17,42 @@ Meaning that construction is more complicated than dynamic menus
 The menu system does not store field variables, instead it uses references to variables already in your code, this makes integration easier and avoids translations and extra functions.
 
 ##Menu software components
+
+###menuIO files
+
+include this files as needed ex: `#include <menuIO/serialOut.h>`
+
+menuIO/adafruitGfxOut.h - use adafruit output devices.
+
+menuIO/ansiSerialOut.h - use serial output with an ANSI terminal
+
+menuIO/chainStream.h - join multiple input streams into one.
+
+menuIO/clickEncoderIn.h - use PCINT wired encoder
+
+menuIO/encoderIn.h - use generic encoder
+
+menuIO/esp8266Out.h - for esp8266 web output (experimental)
+
+menuIO/keyIn.h - use generic buttons
+
+menuIO/lcdOut.h - use Malpartida's LCD's drivers
+
+menuIO/liquidCrystalOut.h - standard LCD output
+
+menuIO/serialOut.h - use standard serial output.
+
+menuIO/softKeyIn.h - use generic buttons with software debounce
+
+menuIO/u8g2Out.h - use U8g² screen device.
+
+menuIO/U8GLibOut.h - use U8GLib screen device.
+
+menuIO/utftOut.h - use utf screen device.
+
+menuIO/utouchIn.h - use touch input device.
+
+menuIO/xmlFmt.h - formater to write menu as xml, used by esp8266 web interface (experimental)
 
 ###Menu structure
 
