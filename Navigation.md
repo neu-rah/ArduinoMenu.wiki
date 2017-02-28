@@ -79,7 +79,7 @@ where:
 
 **void poll()** full automation mode tick. Does input and output as needed
 
-**doNav(navCmd cmd)** send navigation command to this object
+**void doNav(navCmd cmd)** send navigation command to this object
 
 **navCmd enter()** aux function, process enter command.
 
@@ -87,7 +87,7 @@ where:
 
 **void idleOn(idleFunc task=inaction)** enter idle mode with optional processing function
 
-**idleOff()** leave idle mode
+**void idleOff()** leave idle mode
 
 **void alert(char *msg,bool modal=true)** try to print message to output (experimental), this is known to bad behave on some devices (flicking).
 
