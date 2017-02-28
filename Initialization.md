@@ -55,6 +55,14 @@ we need a static list of output pointers (menuOut*) to provide to the **outputLi
 
 **Using macro**
 
+MENU_OUTPUTS(«name»,«MAX_DEPTH»
+  ,«output device»
+  ,«output device»
+  [,«output device»]
+);
+
+example:
+
 ```c++
 MENU_OUTPUTS(simpleOut,MAX_DEPTH
   ,SERIAL_OUT(Serial)
