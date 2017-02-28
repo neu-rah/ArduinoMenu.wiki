@@ -22,7 +22,7 @@ Also all menu used ram is allocated at startup, avoiding dynamic ram allocation 
 
 ###Inputs
 
-We support multiple parallel inputs, so the input is usually defined as an array of devices.
+We support multiple parallel inputs, so the input is usually either a single stream or an array of streams concatenated with chainStream object.
 
 the following macro can be used
 
