@@ -48,7 +48,7 @@ So if none is called the menu is not executing any IO and your code is free to u
 Also if the menu system calls one of your functions as a result of iteration, then the menu will not be executing while your function does not return.
 Unless of course you define some other interrupt driven method that calls the menu meanwhile.
 
-menu execution/iteration is done by using some API functions
+menu execution/iteration is done by using some API functions as members of the main navigation object (navRoot).
 
 One of this functions must be called regularly because the system just verifies if there is available input or output need and returns.
 
