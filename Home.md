@@ -24,69 +24,22 @@ Also all menu used ram is allocated at startup, avoiding dynamic ram allocation 
 
 We support multiple parallel inputs, so the input is usually either a single stream or an array of streams concatenated with chainStream object.
 
-the following macro can be used
-
-MENU_INPUTS(«name», «input device» [,«list of input devices»]);
-
-where:
-
-«name» is the variable name that will be created on your sketch to hold the inputs lists.
-you can latter refer to that variable if needed.
-
-the name is followed by a list of input devices (anything that can be a stream)
-
-example:
-```c++
-//create a variable 'in' and store there an input, in this case simply the serial input
-MENU_INPUTS(in,&Serial);
-```
-
-the inputs list can also be defined without the macro using several definitions
+see [inputs](https://github.com/neu-rah/ArduinoMenu/wiki/Input) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization) for more details.
 
 ###Outputs
 
 We support multiple parallel devices, this is useful on final products because it provides alternatives in case of failure of the main output device.
 Usually an LCD or TFT as main output and serial output as a maintenance/backup output device.
 
-MENU_OUTPUTS(«name»,«MAX_DEPTH»
-  ,«output device»
-  ,«output device»
-  [,«output device»]
-);
-
-example:
-```c++
-MENU_OUTPUTS(out,MAX_DEPTH
-  ,SERIAL_OUT(Serial)
-  ,NONE//must have 2 items at least
-);
-```
-
-where:
-«name» is the c++ variable name that will hold the outputs list
-«MAX_DEPTH» is an integer defining the maximum depth of navigation layers (sub-menus and choice/select fields) that can be nested.
-this is followed by a list of output devices (minimum 2).
-
-See also max. depth definition on the navigation control
+see [output](https://github.com/neu-rah/ArduinoMenu/wiki/Output) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#defining-outputs) for more details
 
 ###Navigation control
 All navigation is centrally controlled by a navigation root object
 
-the navigation root object holds the lists of inputs and outputs as well as a list layer navigation status used to navigate down on sub-menus and to preserve status when we navigate back.
+the navigation root object holds the lists of inputs and outputs as well as a list layer navigation status aus. objects, used to navigate down on sub-menus and to preserve status when we navigate back.
 Because this menu avoids dynamic memory allocation, we need to tell beforehand the maximum nested depth level, any sub-menu or choice/select field must count as one depth layer.
 
-NAVROOT(«name»,«menu entry»,«MAX_DEPTH»,«in»,«out»);
-
-«name» is the c++ variable name to hold this navigation object (class navRoot instance), you can latter refer to this or call members functions of this object.
-«menu entry» - the c++ variable name given to a menu that you want to be the main or entry level for this navigation.
-«MAX_DEPTH» - integer specifying the maximum navigation depth
-«in» c++ variable name given when defined the list of inputs
-«out» c++ variable name given when defined the output devices list.
-
-example:
-```c++
-NAVROOT(nav,mainMenu,MAX_DEPTH,in,out);
-```
+see [navigation](https://github.com/neu-rah/ArduinoMenu/wiki/Navigation) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-central-navigation-object) for more details
 
 ###Menu execution
 
