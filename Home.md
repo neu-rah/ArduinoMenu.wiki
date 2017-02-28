@@ -22,37 +22,37 @@ The menu system does not store field variables, instead it uses references to va
 
 include this files as needed ex: `#include <menuIO/serialOut.h>`
 
-menuIO/adafruitGfxOut.h - use adafruit output devices.
+**menuIO/adafruitGfxOut.h** - use adafruit output devices.
 
-menuIO/ansiSerialOut.h - use serial output with an ANSI terminal
+**menuIO/ansiSerialOut.h** - use serial output with an ANSI terminal
 
-menuIO/chainStream.h - join multiple input streams into one.
+**menuIO/chainStream.h** - join multiple input streams into one.
 
-menuIO/clickEncoderIn.h - use PCINT wired encoder
+**menuIO/clickEncoderIn.h** - use PCINT wired encoder
 
-menuIO/encoderIn.h - use generic encoder
+**menuIO/encoderIn.h** - use generic encoder
 
-menuIO/esp8266Out.h - for esp8266 web output (experimental)
+**menuIO/esp8266Out.h** - for esp8266 web output (experimental)
 
-menuIO/keyIn.h - use generic buttons
+**menuIO/keyIn.h** - use generic buttons
 
-menuIO/lcdOut.h - use Malpartida's LCD's drivers
+**menuIO/lcdOut.h** - use Malpartida's LCD's drivers
 
-menuIO/liquidCrystalOut.h - standard LCD output
+**menuIO/liquidCrystalOut.h** - standard LCD output
 
-menuIO/serialOut.h - use standard serial output.
+**menuIO/serialOut.h** - use standard serial output.
 
-menuIO/softKeyIn.h - use generic buttons with software debounce
+**menuIO/softKeyIn.h** - use generic buttons with software debounce
 
-menuIO/u8g2Out.h - use U8g² screen device.
+**menuIO/u8g2Out.h** - use U8g² screen device.
 
-menuIO/U8GLibOut.h - use U8GLib screen device.
+**menuIO/U8GLibOut.h** - use U8GLib screen device.
 
-menuIO/utftOut.h - use utf screen device.
+**menuIO/utftOut.h** - use utf screen device.
 
-menuIO/utouchIn.h - use touch input device.
+**menuIO/utouchIn.h** - use touch input device.
 
-menuIO/xmlFmt.h - formater to write menu as xml, used by esp8266 web interface (experimental)
+**menuIO/xmlFmt.h** - formater to write menu as xml, used by esp8266 web interface (experimental)
 
 ###Menu structure
 
