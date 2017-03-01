@@ -13,7 +13,7 @@ A main menu with some sub-menus and multiple choice fields will have depth 2, pr
 
 **outputsList &out** list of available outputs
 
-**Stream& in** input stream (can be an aglomeration of streams)
+**Stream& in** input stream (can be an agglomeration of streams)
 
 **navNode* path** hold information for each navigation step, entering a sub-menu or choice/select field
 
@@ -25,7 +25,7 @@ A main menu with some sub-menus and multiple choice fields will have depth 2, pr
 
 **bool showTitle=true** when true show menu title on top line if devices has more than one line.
 
-**idleFunc idleTask=inaction** what to do when menu exits, by default this idlefunc is pointed as sleepTask when menu is suspended
+**idleFunc idleTask=inaction** what to do when menu exits, by default this idleFunc is pointed as sleepTask when menu is suspended
 
 **idleFunc sleepTask=NULL** user task when suspending menu, see idleOn / idleOff
 
@@ -85,7 +85,7 @@ _where:_
 
 **navCmd exit()** aux function, process exit command.
 
-**void idleOn(idleFunc task=inaction)** enter idle mode with optional processing function, the menu will stop processing inputs and will only call the pointed function on poll. Its usefull to define alert messages or error status, however it can be called onstart/end of idle and on pollif the output device has not the **minimalRedraw** style.
+**void idleOn(idleFunc task=inaction)** enter idle mode with optional processing function, the menu will stop processing inputs and will only call the pointed function on poll. Its useful to define alert messages or error status, however it can be called on start/end of idle and on poll if the output device has not the **minimalRedraw** style.
 
 **void idleOff()** leave idle mode and continue processing input/output
 
@@ -132,7 +132,7 @@ navRoot object uses an array of this object with size maxDepth.
 
 ##navCmd structure
 
-this structure represents a navigation command, it can be used to call navRoot::doCmd and drive the system programatically.
+this structure represents a navigation command, it can be used to call navRoot::doCmd and drive the system programmatically.
 
 ```c++
 struct navCmd {
