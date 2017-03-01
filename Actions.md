@@ -6,7 +6,7 @@ They are the core of the structure unit (prompt/option) and all other menu struc
 
 The system initializes it from user callback functions with a couple of allowed formats.
 
-At construction moment usually an event mask is provided to condicionate the action call.
+At construction moment usually an event mask is provided to filter the action call.
 
 ###Callback format
 
@@ -44,14 +44,14 @@ result myFunc3(eventMask e,prompt& p);
 ```
 _etc.._
 
-Note that the delivered prompt objects does not provide information about navigation, even if it is a menu, there is no direct information about the selected option. Unless you know beforehand who has the handler and by conssequence who's the owner menu or at the very least you are **sure** that its a menu...
+Note that the delivered prompt objects does not provide information about navigation, even if it is a menu, there is no direct information about the selected option. Unless you know beforehand who has the handler and by consequence who's the owner menu or at the very least you are **sure** that its a menu...
 
-The provided context passed by is somehow diminute, but because we can have customize this functions per element whe can have extra information by knowing the set of actions that has been given a particular callback function.
+The provided context passed by is somehow short, but because we can have customize this functions per element we can have extra information by knowing the set of actions that has been given a particular callback function.
 Without this user organization there is no information on the given prompt object about the menu structure it was inserted into or the navigation status. That can only arise from your organization.
 
 _example:_
 
-if `void op2()` has been given as a callback function to a single menu option along with an event mask of `eneterEvent`, then no extra info is needed, we already know it was an enter on that single menu option.
+if `void op2()` has been given as a callback function to a single menu option along with an event mask of `enterEvent`, then no extra info is needed, we already know it was an enter on that single menu option.
 
 menu options can sometimes share the same callback, either because we do not care about any context or because they belong to a group who's context is known, like: they are all members of a known menu.
 
