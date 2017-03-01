@@ -50,9 +50,9 @@ You can also use the chainStream utility to generate a NULL stream if you plan t
 chainStream<0> in(NULL);//<-- this creates a NULL stream
 ```
 
-The null stream (never has input) might be useful for programatic menu drive.
+The null stream (never has input) might be useful for programmatic menu drive.
 
-##Programatic drive
+##Programmatic drive
 
 ###Parsed drive
 
