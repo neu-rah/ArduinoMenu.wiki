@@ -34,7 +34,7 @@ return a **prompt** object representing the indexed option
 nav.selected()
 ```
 
-return a **prompt** object representing the currect selected option
+return a **prompt** object representing the current selected option
 
 ##Start without menu
 
