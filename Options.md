@@ -5,7 +5,7 @@
 
 Global `options` are just a pointer to **config** object, providing some customization.
 
-By default defaultOptionsare used but a diferent object pointer can be provided at any tyme.
+A different object pointer can be provided at any time.
 
 ```c++
 struct config {
@@ -32,9 +32,13 @@ config myOptions(
   true,//use updateEvent
   true//can exit from main menu
 );
+
+...
+
+options=&myOptions;
 ```
 
-###Navigation characters/comands table
+###Navigation characters/commands table
 
 This table provides a mapping between navigation command and character codes.
 
