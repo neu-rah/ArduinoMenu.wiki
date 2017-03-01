@@ -82,7 +82,7 @@ Menu::outputsList out(NULL,0);
 
 here defining and **outputsList** name **out** with length zero.
 
-###Define central navigation object
+##Define central navigation object
 
 This object will control all navigation coordinating inputs and outputs lists along with a menu definition.
 
