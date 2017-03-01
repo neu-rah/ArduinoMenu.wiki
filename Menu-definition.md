@@ -1,5 +1,7 @@
 ##Menu definition macros
 
+### Options
+
 This macros define read-only static menu structure (PROGMEM on system that support it).
 
 **OP** - define a prompt with associated action function
@@ -23,6 +25,8 @@ The action function can send back some 'result' information to be interpreted by
 
 The option is anonymous because no variable representing this it will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
 
+###Menu
+
 **MENU** - define a menu
 
 MENU( id, title, action, events mask, styles, Option, Option, [Option,...])
@@ -43,6 +47,12 @@ disabling an option.
 ```c++
 myMenu[2].disable();//example of disabling a menu option
 ```
+
+###Fields
+
+Fields are special options that hook up to existing variables (by reference) and will update the variables as result of iteration.
+
+> Beware when using string values on AVR devices because the original alternative values are stored in flash memory
 
 **FIELD** - numeric field for editing and range validate a numeric variable (int, float, double, unsigned int, etc...)
 
