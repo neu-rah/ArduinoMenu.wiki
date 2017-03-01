@@ -85,7 +85,7 @@ _where:_
 
 **navCmd exit()** aux function, process exit command.
 
-**void idleOn(idleFunc task=inaction)** enter idle mode with optional processing function, the menu will stop processing inputs and will only call the pointed function on poll. Its useful to define alert messages or error status, however it can be called on start/end of idle and on poll if the output device has not the **minimalRedraw** style.
+**void idleOn(idleFunc task=inaction)** enter idle mode with optional processing function, the menu will stop processing inputs and will only call the pointed function on start/end of idle and on poll if the output device has not the **minimalRedraw** style.
 
 **void idleOff()** leave idle mode and continue processing input/output
 
