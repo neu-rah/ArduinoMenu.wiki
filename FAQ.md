@@ -56,3 +56,26 @@ options->canExit=false;
 ```
 
 Also you can provide an alternative config options setting with that options already set to false.
+
+###Get a field value
+The menu does not store values (maybe some backups) instead it uses existing values from your code, so you already have access to field values. The menu system will change the variable value when needed.
+
+_example:_
+
+```c++
+//outside setup or loop
+int percent=0;
+
+...
+
+//on menu definition
+FIELD(percent,"Power","%",...)
+
+...
+
+//when you want the value just use the variable
+//in example, for printing
+Serial.print("my percent value:");
+Serial.println(percent);
+```
+
