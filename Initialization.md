@@ -70,7 +70,7 @@ MENU_OUTPUTS(simpleOut,MAX_DEPTH
 );
 ```
 
-if using this macro we have to have at least two outputs. The macro creates an outputs list named **simpleOut** on this case, you can refer to the given name when refereeing to this list.
+if using this macro we have to have at least two outputs. The macro creates an outputs list named **simpleOut** on this case, you can refer to the given name when referring to this list.
 
 This macro defines both the outputs list and the needed menu output drivers, here just SERIAL_OUT(Serial) and NONE.
 
