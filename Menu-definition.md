@@ -185,7 +185,7 @@ this is used to for the filter mask and also send as a parameter to the event ha
 
 **selBlurEvent** child about to lose focus
 
-**updateEvent** field values has been updated, this is only used if `options->useUpdateEvent=true` otherwise enterEvent will be used. (_from 3.0.8+_)
+**updateEvent** field values has been updated, this is only used if `options->useUpdateEvent=true` otherwise enterEvent will be used. (_from 3.1.0_)
 
 **anyEvent** all events
 
