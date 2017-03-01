@@ -27,7 +27,7 @@ The option is annonymous because no variable representing this it will be create
 
 MENU( id, title, action, events mask, styles, Option, Option, [Option,...])
 
-a menu object 'id' is statically created and can be refered in your sketch by its 'id'.
+a menu object 'id' is statically created and can be referred in your sketch by its 'id'.
 
 ```c++
   MENU(myMenu,"Schedule",doNothing,noEvent,wrapStyle
@@ -54,11 +54,11 @@ int pwm=0;
 FIELD(pwm,"Power","%",0,100,10,1,doNothing,noEvent,noStyle)
 ```
 
-**SELECT** - define varible value by selecting from an enumerated list of possible values. Click to start, select, click to end.
+**SELECT** - define variable value by selecting from an enumerated list of possible values. Click to start, select, click to end.
 
-SELECT(var.name, id, title, action, events meask, styles, value, value [, value ...])
+SELECT(var.name, id, title, action, events mask, styles, value, value [, value ...])
 
-This creates a static menu like structure associated with a variable, enumeratin all possible variable values.
+This creates a static menu like structure associated with a variable, enumerating all possible variable values.
 Changing the selection will change the variable value and also reflects variable changes done elsewhere.
 
 ```c++
@@ -96,12 +96,12 @@ MENU(myMenu,"Schedule",doNothing,noEvent,wrapStyle
 
 Creates a menu-like structure enumerating all possible values of the associated var.
 
-**CHOOSE** -  define varible value by chosing from an enumerated list of possible values. Enumerated list of values shown as a submenu.
+**CHOOSE** -  define variable value by choosing from an enumerated list of possible values. Enumerated list of values shown as a sub-menu.
 
-CHOOSE(var.name, id, title, action, evant mask, styles, value, value [,valu ...])
+CHOOSE(var.name, id, title, action, event mask, styles, value, value [,value ...])
 
 ```c++
-int chooseTest=-1;//some variable used by your code (not necessarly an int)
+int chooseTest=-1;//some variable used by your code (not necessarily an int)
 CHOOSE(chooseTest,chooseMenu,"Choose",doNothing,noEvent,noStyle
   ,VALUE("First",1,doNothing,noEvent)
   ,VALUE("Second",2,doNothing,noEvent)
@@ -117,7 +117,7 @@ MENU(mainMenu,"Main menu",doNothing,noEvent,wrapStyle
 
 Creates a static menu like structure enumerating all possible values of the associated varible.
 
-**SUBMENU** - include a menu as submenu or a SELECT|TOGGLE|CHOOSE field.
+**SUBMENU** - include a menu as sub-menu or a SELECT|TOGGLE|CHOOSE field.
 
 ```c++
 MENU(myMenu,"Schedule",doNothing,noEvent,wrapStyle
@@ -143,7 +143,7 @@ EXIT("<Back")
 
 
 
-Create an option that exits the curremt menu as default action.
+Create an option that exits the current menu as default action.
 
 ## styles
 
