@@ -1,4 +1,4 @@
-#class navRoot
+##class navRoot
 
 A central navigation control, automating a menu structure, a list of inputs and a list of outputs.
 This object uses a list of navigation nodes, one for each depth level.
@@ -9,11 +9,11 @@ _example:_
 
 A main menu with some sub-menus and multiple choice fields will have depth 2, provided that the sub-menus are simple (do not have other sub-sub-menus).
 
-##public data members
+###public data members
 
 **outputsList &out** list of available outputs
 
-**Stream& in** list of inputs
+**Stream& in** input stream (can be an aglomeration of streams)
 
 **navNode* path** hold information for each navigation step, entering a sub-menu or choice/select field
 
@@ -25,29 +25,29 @@ A main menu with some sub-menus and multiple choice fields will have depth 2, pr
 
 **bool showTitle=true** when true show menu title on top line if devices has more than one line.
 
-**idleFunc idleTask=inaction** what to do when menu exits
+**idleFunc idleTask=inaction** what to do when menu exits, by default this idlefunc is pointed as sleepTask when menu is suspended
 
-**idleFunc sleepTask=NULL** user task when suspending menu
+**idleFunc sleepTask=NULL** user task when suspending menu, see idleOn / idleOff
 
 **navTarget* navFocus=NULL** shortcut for the current input target (selected element)
 
-##constructing
+###constructing
 
 ```c++
 navRoot(menuNode& root,navNode* path,idx_t maxDepth,Stream& in,outputsList &o)
 ```
 
-where:
+_where:_
 
-  **root** menu object for entry level
+**root** menu object for entry level
 
-  **path** array of navigation level controllers (size maxDepth)
+**path** array of navigation level controllers (size maxDepth)
 
-  **maxDepth** max. navigation path depth
+**maxDepth** max. navigation path depth
 
-  **in** inputs control object (can be NO_INPUTS_NAV)
+**in** inputs control object (can be NO_INPUTS_NAV)
 
-  **out** outputs control object (can be NO_OUTPUTS_NAV)
+**out** outputs control object (can be NO_OUTPUTS_NAV)
 
 ##public member functions
 
@@ -85,18 +85,18 @@ where:
 
 **navCmd exit()** aux function, process exit command.
 
-**void idleOn(idleFunc task=inaction)** enter idle mode with optional processing function
+**void idleOn(idleFunc task=inaction)** enter idle mode with optional processing function, the menu will stop processing inputs and will only call the pointed function on poll. Its usefull to define alert messages or error status, however it can be called onstart/end of idle and on pollif the output device has not the **minimalRedraw** style.
 
-**void idleOff()** leave idle mode
+**void idleOff()** leave idle mode and continue processing input/output
 
 **void alert(char *msg,bool modal=true)** try to print message to output (experimental), this is known to bad behave on some devices (flicking).
 
-#class navNode
+##class navNode
 
 This object controls a single navigation depth layer, targeting a menu or multi-choice option.
 navRoot object uses an array of this object with size maxDepth.
 
-##public data members
+###public data members
 
 **idx_t sel=0** current selection index
 
@@ -161,7 +161,7 @@ where
 
 **operator navCmds() const** conversion to raw **navCmd** code when needed
 
-###enum navCmds
+####enum navCmds
 
 * **noCmd** do nothing
 * **escCmd** escape/exit

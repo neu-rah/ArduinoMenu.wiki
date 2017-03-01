@@ -21,7 +21,7 @@ The action function will be called on every event occurrence.
 
 The action function can send back some 'result' information to be interpreted by the caller. The meaning of this result depends on the caller and it might ignore it.
 
-It is annonymous because no variable representing this particular option will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
+The option is annonymous because no variable representing this it will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
 
 **MENU** - define a menu
 
@@ -159,13 +159,13 @@ this is used to for the filter mask and also send as a parameter to the event ha
 
 **noEvent** no event (use if you do not want an handler function)
 
-**activateEvent** the item is about to be active (system event)
+**activateEvent** the item is about to be active (system event) (_do not use_)
 
-**enterEvent** entering navigation level (this menu is now active)
+**enterEvent** entering navigation level (this menuNode is now active)
 
 **exitEvent** leaving navigation level
 
-**returnEvent** entering previous level (return)
+**returnEvent** entering previous level (return) (_not implemented yet_)
 
 **focusEvent** element just gained focus
 
@@ -175,17 +175,19 @@ this is used to for the filter mask and also send as a parameter to the event ha
 
 **selBlurEvent** child about to lose focus
 
+**updateEvent** field values has been updated, this is only used if `options->useUpdateEvent=true` otherwise enterEvent will be used. (_from 3.0.8+_)
+
 **anyEvent** all events
 
 events can be combined like:
 
 ```c++
-enterEvent | exitEvent
+enterEvent | exitEvent | updateEvent
 ```
 
-when forming a mask of allowed event, as when defining menu elements.
+when forming a mask of allowed events, as when defining menu elements.
 
-They **should not** be combined when sending navigation commands to dispatch.
+They **should not** be combined when sending navigation commands.
 
 ## user commands
 
