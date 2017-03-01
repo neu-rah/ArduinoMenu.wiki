@@ -1,12 +1,12 @@
 ## Actions
 
-Menu actions are hooks into your code. That means the object used by the menu system to store your function to be called later in response to some events.
+Menu actions are hooks into your code. That means the object used by the menu system to store a reference to your function, to be called later in response to some events.
 
 They are the core of the structure unit (prompt/option) and all other menu structure objects. So every element can have its own custom dispatch function.
 
 The system initializes it from user callback functions with a couple of allowed formats.
 
-At construction moment usually an event mask is provided to filter the action call.
+At construction moment usually an event mask is also provided to filter the action call.
 
 ###Callback format
 
