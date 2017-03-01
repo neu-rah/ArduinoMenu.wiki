@@ -32,7 +32,7 @@ Callback functions can have parameters format:
 **(eventMask event)** - the event being delivered
 **(eventMask event, prompt &item)** - the event and the related menu prompt
 
-_example:_
+###example:
 
 ```c++
 void myFunc1();
