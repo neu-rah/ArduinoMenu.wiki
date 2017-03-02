@@ -1,5 +1,3 @@
-##F.A.Q.
-
 ###Current navigation level controller
 ```c++
 nav.node()
