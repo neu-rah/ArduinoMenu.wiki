@@ -2,9 +2,9 @@
 
 Menu structure objects are somehow complicated in great extent due to flash memory (PROGMEM) usage and the AVR architecture along with the bad combination of C++.
 
-That sayd, you should take some caution when messing arroud with them, specially do not try to read pointers to flash, and there are some on menu structures, with regular reading memory funtions like print or println or any other that read data from ram.
+That said, you should take some caution when messing around with them, specially do not try to read pointers to flash, and there are some on menu structures, with regular reading memory functions like print or println or any other that read data from ram.
 
-Aniway I will only present some basic aspects of the objects and its hierarchy.
+Anyway I will only present some basic aspects of the objects and its hierarchy.
 
 
 ###Prompt (OP)
@@ -47,7 +47,7 @@ parse one character from the input in the given navigation context.
 
 _where:_
 
-**nav** navigation context pointing to current menu with infor about selection (see navNode).
+**nav** navigation context pointing to current menu with information about selection (see navNode).
 
 **in** the input stream.
 
@@ -55,7 +55,7 @@ _where:_
 
 execute the navigation command within the navigation context
 
-**nav** navigation context pointing to current menu with infor about selection (see navNode).
+**nav** navigation context pointing to current menu with information about selection (see navNode).
 
 **cmd** the navigation command (see navCmds)
 
@@ -115,17 +115,17 @@ interact with a ranged numeric value by changing and trimming it inside bounds.
 
 #####bool tunning=false;
 
-true if the field edition is on fine tunning phase.
+true if the field edition is on fine tuning phase.
 
 #####T reflex
 
-a copy of the last edited value toi detect external changes and signal changed to reflect the change back to the menu user.
+a copy of the last edited value to detect external changes and signal changed to reflect the change back to the menu user.
 
 #####idx_t printTo(navRoot &root,bool sel,menuOut& out, idx_t idx,idx_t len) override;
 
 print this element on a menu output device
 
-**return:** the ramaining space
+**return:** the remaining space
 
 _where:_
 
@@ -161,7 +161,7 @@ get the increment step
 
 #####inline T tune() const
 
-get the tunning step
+get the tuning step
 
 ##void clamp()
 
@@ -181,11 +181,11 @@ base for all enumerated fields (Toggle, select, Choice)
 
 #####idx_t sync()
 
-Syncronize the selected value with the variable (assuming that the variable can not have values other than the enumerated ones)
+Synchronize the selected value with the variable (assuming that the variable can not have values other than the enumerated ones)
 
 #####idx_t sync(idx_t i)
 
-Syncronize the variable value with the selection
+Synchronize the variable value with the selection
 
 #####virtual idx_t selected() const
 
