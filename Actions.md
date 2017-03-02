@@ -29,7 +29,9 @@ returning quit can be ignored or be interpreted as a menu exit in some combinati
 Callback functions can have parameters format:
 
 **()** - void, no parameters
+
 **(eventMask event)** - the event being delivered
+
 **(eventMask event, prompt &item)** - the event and the related menu prompt
 
 ###examples:
