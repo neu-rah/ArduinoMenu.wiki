@@ -53,9 +53,15 @@ on setup function:
 options->canExit=false;
 ```
 
-Also you can provide an alternative config options setting with that options already set to false.
+Also you can provide an alternative config options setting, with that options already set to false.
 
-###Get a field value
+##Reset current menu selection to top
+
+```c++
+nav.doNav(navCmd(idxCmd,0))
+```
+
+##Get a field value
 The menu does not store values (maybe some backups) instead it uses existing values from your code, so you already have access to field values. The menu system will change the variable value when needed.
 
 _example:_
