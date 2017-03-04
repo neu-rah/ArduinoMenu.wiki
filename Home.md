@@ -16,6 +16,20 @@ Meaning that construction is more complicated than dynamic menus
 
 The menu system does not store field variables, instead it uses references to variables already in your code, this makes integration easier and avoids translations and extra functions.
 
+##Objects organization
+
+Objects can be IO devices, navigation controllers or menu structure. All is organized around the root navigation object.
+
+####Navigation
+The root navigation object uses a set of navigation level controllers and deal with all aspects of navigation, selected options, active menus etc...
+It also responds to commands and its the way of doing navigation status, by sending navigation commands to the navigation objects.
+
+####Menu Structure
+This objects deal with the menu text and structure along with user iteration hooks.
+
+####IO Objects
+Store information about IO device. The root navigation access to them to do its job.
+
 ##Menu software components
 
 ###menuIO files
