@@ -8,11 +8,11 @@ The system initializes it from user callback functions with a couple of allowed 
 
 At construction moment usually an event mask is also provided to filter the action call.
 
-###Callback format
+### Callback format
 
 Your functions must belong to a strict set of accepted formats to be used as actions callbacks.
 
-####Return
+#### Return
 
 The return type can be:
 
@@ -24,7 +24,7 @@ The return type can be:
 
 returning quit can be ignored or be interpreted as a menu exit in some combination of cases, depending on the context.
 
-####Parameters
+#### Parameters
 
 Callback functions can have parameters format:
 
@@ -34,7 +34,7 @@ Callback functions can have parameters format:
 
 **(eventMask event, prompt &item)** - the event and the related menu prompt
 
-###examples:
+### examples:
 
 ```c++
 void myFunc1();
