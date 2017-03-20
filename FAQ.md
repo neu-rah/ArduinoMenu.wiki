@@ -1,11 +1,11 @@
-###Current navigation level controller
+### Current navigation level controller
 ```c++
 nav.node()
 ```
 
 return a (navNode) navigation level controller object,  see navigation
 
-###Active menu
+### Active menu
 ```c++
 nav.active()
 ```
@@ -13,28 +13,28 @@ resturns a **menuNode** object, the menuNode is a menu prompt that can receive k
 
 Can be a menu/sub-menu or any kind of field.
 
-###Selected option
+### Selected option
 ```c++
 nav.node().sel
 ```
 
 return the index of the selected option.
 
-###Get option by index
+### Get option by index
 ```c++
 nav.node()[idx]
 ```
 
 return a **prompt** object representing the indexed option
 
-###Get selected option
+### Get selected option
 ```c++
 nav.selected()
 ```
 
 return a **prompt** object representing the current selected option
 
-###Start without menu
+### Start without menu
 
 on setup do:
 
@@ -46,7 +46,7 @@ suspended menu will resume when pressing select.
 
 Also you can have any other suspension method because the menu is executed only when one of it's IO function is called (poll/doInput/doOutput). So if not calling them.. there is no menu.
 
-###Prevent menu from exit
+### Prevent menu from exit
 
 on setup function:
 ```c++
@@ -55,13 +55,13 @@ options->canExit=false;
 
 Also you can provide an alternative config options setting, with that options already set to false.
 
-###Reset current menu selection to top
+### Reset current menu selection to top
 
 ```c++
 nav.doNav(navCmd(idxCmd,0))
 ```
 
-###Get a field value
+### Get a field value
 The menu does not store values (maybe some backups) instead it uses existing values from your code, so you already have access to field values. The menu system will change the variable value when needed.
 
 _example:_
@@ -82,4 +82,3 @@ FIELD(percent,"Power","%",...)
 Serial.print("my percent value:");
 Serial.println(percent);
 ```
-
