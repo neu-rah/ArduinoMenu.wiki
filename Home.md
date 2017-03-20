@@ -16,23 +16,23 @@ Meaning that construction is more complicated than dynamic menus
 
 The menu system does not store field variables, instead it uses references to variables already in your code, this makes integration easier and avoids translations and extra functions.
 
-##Objects organization
+## Objects organization
 
 Objects can be IO devices, navigation controllers or menu structure. All is organized around the root navigation object.
 
-####Navigation
+#### Navigation
 The root navigation object uses a set of navigation level controllers and deal with all aspects of navigation, selected options, active menus etc...
 It also responds to commands and its the way of doing navigation status, by sending navigation commands to the navigation objects.
 
-####Menu Structure
+#### Menu Structure
 This objects deal with the menu text and structure along with user iteration hooks.
 
-####IO Objects
+#### IO Objects
 Store information about IO device. The root navigation access to them to do its job.
 
-##Menu software components
+## Menu software components
 
-###menuIO files
+### menuIO files
 
 include this files as needed ex: `#include <menuIO/serialOut.h>`
 
@@ -68,26 +68,26 @@ include this files as needed ex: `#include <menuIO/serialOut.h>`
 
 **menuIO/xmlFmt.h** - formater to write menu as xml, used by esp8266 web interface (experimental)
 
-###Menu structure
+### Menu structure
 
 This is done using a set of macros to define menus, atach menus to other menus to form sub-menus, numeric fields and choice/selection fields.
 Macros are used to define most of the menu data as static and stored on flash memory, because ram memory is critical on AVR devices.
 Also all menu used ram is allocated at startup, avoiding dynamic ram allocation and making memory usage more predictable.
 
-###Inputs
+### Inputs
 
 We support multiple parallel inputs, so the input is usually either a single stream or an array of streams concatenated with chainStream object.
 
 see [inputs](https://github.com/neu-rah/ArduinoMenu/wiki/Input) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization) for more details.
 
-###Outputs
+### Outputs
 
 We support multiple parallel devices, this is useful on final products because it provides alternatives in case of failure of the main output device.
 Usually an LCD or TFT as main output and serial output as a maintenance/backup output device.
 
 see [output](https://github.com/neu-rah/ArduinoMenu/wiki/Output) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#defining-outputs) for more details
 
-###Navigation control
+### Navigation control
 All navigation is centrally controlled by a navigation root object
 
 the navigation root object holds the lists of inputs and outputs as well as a list layer navigation status aus. objects, used to navigate down on sub-menus and to preserve status when we navigate back.
@@ -95,7 +95,7 @@ Because this menu avoids dynamic memory allocation, we need to tell beforehand t
 
 see [navigation](https://github.com/neu-rah/ArduinoMenu/wiki/Navigation) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-central-navigation-object) for more details
 
-###Menu execution
+### Menu execution
 
 The menu system depends on your code to call one of its functions to iterate the system.
 So if none is called the menu is not executing any IO and your code is free to use the IO devices.
