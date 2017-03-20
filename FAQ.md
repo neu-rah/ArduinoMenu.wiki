@@ -9,7 +9,7 @@ return a (navNode) navigation level controller object,  see navigation
 ```c++
 nav.active()
 ```
-resturns a **menuNode** object, the menuNode is a menu prompt that can receive keys/comands and has an optional associated action.
+returns a **menuNode** object, the menuNode is a menu prompt that can receive keys/comands and has an optional associated action.
 
 Can be a menu/sub-menu or any kind of field.
 
