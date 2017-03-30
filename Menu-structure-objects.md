@@ -163,9 +163,9 @@ get the increment step
 
 get the tuning step
 
-<del>##void clamp()
+<del>##void clamp()</del>
 
-force value into bounds</del>
+<del>force value into bounds</del>
 
 ###menuValue
 
