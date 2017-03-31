@@ -1,7 +1,7 @@
-##Navigation options
+## Navigation options
 
 
-###Global config options
+### Global config options
 
 Global `options` are just a pointer to **config** object, providing some customization.
 
@@ -38,7 +38,7 @@ config myOptions(
 options=&myOptions;
 ```
 
-###Navigation characters/commands table
+### Navigation characters/commands table
 
 This table provides a mapping between navigation command and character codes.
 
