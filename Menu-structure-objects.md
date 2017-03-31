@@ -1,4 +1,4 @@
-##Menu structure objects
+## Menu structure objects
 
 Menu structure objects are somehow complicated in great extent due to flash memory (PROGMEM) usage and the AVR architecture along with the bad combination of C++.
 
@@ -7,7 +7,7 @@ That said, you should take some caution when messing around with them, specially
 Anyway I will only present some basic aspects of the objects and its hierarchy.
 
 
-###Prompt (OP)
+### Prompt (OP)
 
 Prompts are the most basic menu structure it derives from an Action and associate it with a text.
 
@@ -35,13 +35,13 @@ prompt op1(op1Info);
 
 **OP** macro automates all of that, but it must be used inside a MENU macro.
 
-###navTarget
+### navTarget
 
 `public prompt`
 
 This is an intermediate class of all menu elements that can process keys by definming:
 
-#####virtual void parseInput(navNode& nav,Stream& in);
+##### virtual void parseInput(navNode& nav,Stream& in);
 
 parse one character from the input in the given navigation context.
 
@@ -51,7 +51,7 @@ _where:_
 
 **in** the input stream.
 
-#####virtual void doNav(navNode& nav,navCmd cmd);
+##### virtual void doNav(navNode& nav,navCmd cmd);
 
 execute the navigation command within the navigation context
 
@@ -59,13 +59,13 @@ execute the navigation command within the navigation context
 
 **cmd** the navigation command (see navCmds)
 
-###menuNode
+### menuNode
 
 `public navTarget`
 
 All menu elements that contain a list of other menu elements (like: menu, toggle, choose, select).
 
-#####inline prompt& operator[](idx_t i) const
+##### inline prompt& operator[](idx_t i) const
 
 access sub-element by index
 
@@ -73,7 +73,7 @@ _where:_
 
 *i* the index number of the element
 
-#####bool changed(const navNode &nav,const menuOut& out,bool sub=true) override;
+##### bool changed(const navNode &nav,const menuOut& out,bool sub=true) override;
 
 returns true if this element needs to be redraw on the output devices
 
@@ -85,43 +85,43 @@ _where:_
 
 **sub** true to also check sub elements
 
-#####inline idx_t sz() const
+##### inline idx_t sz() const
 
 returns the numbers of contained elements (list size)
 
-#####inline prompt* const* data() const
+##### inline prompt* const* data() const
 
 get the array of data, caution this might be on flash memory
 
-#####prompt* seek(idx_t* uri,idx_t len) override;
+##### prompt* seek(idx_t* uri,idx_t len) override;
 
 experimental function for assync navigation and web interface
 
-#####bool async(const char \*uri,navRoot& root,idx_t lvl=0) override;
+##### bool async(const char \*uri,navRoot& root,idx_t lvl=0) override;
 
 experimental function for assync navigation and web interface
 
-###menu
+### menu
 
 `public menuNode`
 
 Just a raw menu implementation straight from its base class menuNode. no extra functions added.
 
-###menuField <template>
+### menuField <template>
 
 `public navTarget`
 
 interact with a ranged numeric value by changing and trimming it inside bounds.
 
-#####bool tunning=false;
+##### bool tunning=false;
 
 true if the field edition is on fine tuning phase.
 
-#####T reflex
+##### T reflex
 
 a copy of the last edited value to detect external changes and signal changed to reflect the change back to the menu user.
 
-#####idx_t printTo(navRoot &root,bool sel,menuOut& out, idx_t idx,idx_t len) override;
+##### idx_t printTo(navRoot &root,bool sel,menuOut& out, idx_t idx,idx_t len) override;
 
 print this element on a menu output device
 
@@ -139,71 +139,71 @@ _where:_
 
 **len** allowed length to be used
 
-#####inline T& target() const
+##### inline T& target() const
 
 get the original target value
 
-#####inline const char* units()
+##### inline const char* units()
 
 get units string, caution this might be on flash memory.
 
-#####inline T low() const
+##### inline T low() const
 
 get lower bound
 
-#####inline T high() const
+##### inline T high() const
 
 get upper bound
 
-#####inline T step()
+##### inline T step()
 
 get the increment step
 
-#####inline T tune() const
+##### inline T tune() const
 
 get the tuning step
 
-<del>##void clamp()</del>
+<del>## void clamp()</del>
 
 <del>force value into bounds</del>
 
-###menuValue
+### menuValue
 
 `public prompt`
 
 represents the allowed values on enumerated fields (Toggle, Select, Choice)
 
-###menuVariant <template>
+### menuVariant <template>
 
 `public menuNode`
 
 base for all enumerated fields (Toggle, select, Choice)
 
-#####idx_t sync()
+##### idx_t sync()
 
 Synchronize the selected value with the variable (assuming that the variable can not have values other than the enumerated ones)
 
-#####idx_t sync(idx_t i)
+##### idx_t sync(idx_t i)
 
 Synchronize the variable value with the selection
 
-#####virtual idx_t selected() const
+##### virtual idx_t selected() const
 
 get the selected index
 
-###select <template>
+### select <template>
 
 `public menuVariant<T>`
 
 enumerated field, click and scroll to select value in place.
 
-###toggle <template>
+### toggle <template>
 
 `public menuVariant<T>`
 
 enumerated field, click to change value
 
-#####choose
+##### choose
 
 `public menuVariant<T>`
 
