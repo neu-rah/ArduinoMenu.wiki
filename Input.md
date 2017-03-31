@@ -1,4 +1,4 @@
-##Full automated input
+## Full automated input
 
 Input is normally done by reading a Stream, like the Serial. Menu input drivers are almost all build around the stream functionality, they all have a read and available functions like Serial. So anything that you can transform into a stream can be an input driver, provided that it uses the defined navigation characters.
 
@@ -52,12 +52,12 @@ chainStream<0> in(NULL);//<-- this creates a NULL stream
 
 The null stream (never has input) might be useful for programmatic menu drive.
 
-##Programmatic drive
+## Programmatic drive
 
-###Parsed drive
+### Parsed drive
 
 You can drive the menu system by calling the navRoot::doInput function with a navigation character. This is the easy way.
 
-###API driven
+### API driven
 
 Menu system can also be driven by calling navRoot::doCmd function with a navCmd structure. See details on [Navigation -> navRoot object](https://github.com/neu-rah/ArduinoMenu/wiki/Navigation#class-navroot)
