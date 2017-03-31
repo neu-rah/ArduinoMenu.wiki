@@ -1,4 +1,4 @@
-####`idx_t print_P(Print& s,const char* at,idx_t len)`
+#### `idx_t print_P(Print& s,const char* at,idx_t len)`
 
 print a PROGMEM string, a string that resides on flash memory.
 
@@ -11,7 +11,7 @@ print_P(Serial,item.getText());
 ```
 
 
-####`Print& operator<<(Print& o,prompt const &p)`
+#### `Print& operator<<(Print& o,prompt const &p)`
 
 Stream to print menu items. dealing with all flash memory cares.
 
@@ -19,18 +19,18 @@ Stream to print menu items. dealing with all flash memory cares.
 out<<item;
 ```
 
-####`result Menu::inaction(menuOut& o,idleEvent) {return proceed;}`
+#### `result Menu::inaction(menuOut& o,idleEvent) {return proceed;}`
 
 default idle handler (menu suspended)
 
-####`result Menu::doNothing() {return proceed;}`
+#### `result Menu::doNothing() {return proceed;}`
 
 default callback doNothing, if events mask is noEvent then this functions or any other will never be called.
 
-####`result Menu::doExit() {return quit;}`
+#### `result Menu::doExit() {return quit;}`
 
 default action for menu exit, so any of your functions that return **quit** will also do the same
 
-####`action Menu::noAction(doNothing);`
+#### `action Menu::noAction(doNothing);`
 
 the default action for the doNothing callback.
