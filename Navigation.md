@@ -1,4 +1,4 @@
-##class navRoot
+## class navRoot
 
 A central navigation control, automating a menu structure, a list of inputs and a list of outputs.
 This object uses a list of navigation nodes, one for each depth level.
@@ -9,7 +9,7 @@ _example:_
 
 A main menu with some sub-menus and multiple choice fields will have depth 2, provided that the sub-menus are simple (do not have other sub-sub-menus).
 
-###public data members
+### public data members
 
 **outputsList &out** list of available outputs
 
@@ -31,7 +31,7 @@ A main menu with some sub-menus and multiple choice fields will have depth 2, pr
 
 **navTarget* navFocus=NULL** shortcut for the current input target (selected element)
 
-###constructing
+### constructing
 
 ```c++
 navRoot(menuNode& root,navNode* path,idx_t maxDepth,Stream& in,outputsList &o)
@@ -49,7 +49,7 @@ _where:_
 
 **out** outputs control object (can be NO_OUTPUTS_NAV)
 
-##public member functions
+## public member functions
 
 **navNode& node() const** get current navigation level control node (path[level])
 
@@ -91,12 +91,12 @@ _where:_
 
 **void alert(char *msg,bool modal=true)** try to print message to output (experimental), this is known to bad behave on some devices (flicking).
 
-##class navNode
+## class navNode
 
 This object controls a single navigation depth layer, targeting a menu or multi-choice option.
 navRoot object uses an array of this object with size maxDepth.
 
-###public data members
+### public data members
 
 **idx_t sel=0** current selection index
 
@@ -104,7 +104,7 @@ navRoot object uses an array of this object with size maxDepth.
 
 **static navRoot* root** navigation root object (experimental), this might change to non static to allow multiple navigation root objects.
 
-##public member functions
+## public member functions
 
 **idx_t sz() const** number of menu or selection/choice elements.
 
@@ -130,7 +130,7 @@ navRoot object uses an array of this object with size maxDepth.
 
 **prompt& operator[](idx_t i) const** get item by index
 
-##navCmd structure
+## navCmd structure
 
 this structure represents a navigation command, it can be used to call navRoot::doCmd and drive the system programmatically.
 
@@ -161,7 +161,7 @@ where
 
 **operator navCmds() const** conversion to raw **navCmd** code when needed
 
-####enum navCmds
+#### enum navCmds
 
 * **noCmd** do nothing
 * **escCmd** escape/exit
