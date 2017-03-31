@@ -1,4 +1,4 @@
-##Menu definition macros
+## Menu definition macros
 
 ### Options
 
@@ -25,7 +25,7 @@ The action function can send back some 'result' information to be interpreted by
 
 The option is anonymous because no variable representing this it will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
 
-###Menu
+### Menu
 
 **MENU** - define a menu
 
@@ -48,7 +48,7 @@ disabling an option.
 myMenu[2].disable();//example of disabling a menu option
 ```
 
-###Fields
+### Fields
 
 Fields are special options that hook up to existing variables (by reference) and will update the variables as result of iteration.
 
@@ -163,7 +163,7 @@ Elements can have this static styles.
 
 **wrapStyle** element values list have a circular arrangement.
 
-##events
+## events
 
 this is used to for the filter mask and also send as a parameter to the event handler function.
 
