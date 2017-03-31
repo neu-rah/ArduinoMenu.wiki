@@ -1,6 +1,6 @@
 This page describes output objects, see [output initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-output-devices) for more details.
 
-#panels
+# panels
 
 Menu output devices use a list of panels with at least one defined panel. A panel describes an output area within the output device, it can be a single panel occupying all the device or part of it, leaving some share space, or it may be a list of several panels.
 
@@ -8,7 +8,7 @@ Multiple panels allow preview of sub-menus or field option values if the output 
 If there are more available panels then previous menus can be used to fill the navigation history on the free panels (left).
 The current menu used panel is between the history and the preview.
 
-##Panel
+## Panel
 ```c++
   struct panel {
     idx_t x,y,w,h;
@@ -17,9 +17,9 @@ The current menu used panel is between the history and the preview.
   };
 ```
 
-##Panels list
+## Panels list
 
-###class panelsList
+### class panelsList
 
 public data members:
 
@@ -31,7 +31,7 @@ __navNode** nodes__ some ram space for dynamic navigation data, basically what n
 
 **idx_t cur=0** current panel
 
-###construction
+### construction
 
 ```c++
 panelsList(const panel panels[],navNode* nodes[],idx_t sz)
@@ -45,7 +45,7 @@ _where:_
 
   **sz** number of panels
 
-###Public functions members
+### Public functions members
 
 **void reset(idx_t from=0)** clear all panels references to menu nodes
 
@@ -72,14 +72,14 @@ example:
 outputsList out(NULL,0);
 ```
 
-##public data members
+## public data members
 
 **int cnt=1** number of output devices
 
 **menuOut* const* outs** array of output device drivers
 
 
-##Constructing
+## Constructing
 
 ```c++
 outputsList(menuOut* const outA[],int n);
@@ -91,7 +91,7 @@ _where:_
 
   **n** number of output devices
 
-##public function members
+## public function members
 
 **menuOut& operator[](idx_t i)** get output device by index
 
@@ -117,9 +117,9 @@ _where:_
 
 This class serves as a base for menu output devices. It is derived from system's Print class, that makes it handy for printing out information on the device.
 
-##Enums
+## Enums
 
-###enum styles
+### enum styles
 
 describes the output device attributes and or capabilities. Styles are binary masks and can be combined.
 
@@ -130,7 +130,7 @@ describes the output device attributes and or capabilities. Styles are binary ma
 * **usePreview** use menu or options preview on next panel, if available.
 * **expandEnums** the last element of the enum, just for size control.
 
-###enum fmtParts 
+### enum fmtParts 
 
 Enumerates drawing parts for use in wrapping clients, as the web interface used by ESP8266.
 The driver or format function will be called on start and end of each part, parts are wrapped starting with a fmtPanel at root.
@@ -139,7 +139,7 @@ The driver or format function will be called on start and end of each part, part
 
 fmtPanel,fmtTitle,fmtBody,fmtOp,fmtIdx,fmtCursor,fmtOpBody,fmtPreview,fmtPrompt,fmtField,fmtToggle,fmtSelect,fmtChoose,fmtUnit
 
-##Public data members
+## Public data members
 
 **idx_t* tops** ram workspace for scroll position for panel/node on this device
 
@@ -147,7 +147,7 @@ fmtPanel,fmtTitle,fmtBody,fmtOp,fmtIdx,fmtCursor,fmtOpBody,fmtPreview,fmtPrompt,
 
 **idx_t lastSel=-1** internal control of last selection (might be removed)
 
-##Construction
+## Construction
 
 ```c++
 menuOut(idx_t *topsList,panelsList &pan,styles os=minimalRedraw)
