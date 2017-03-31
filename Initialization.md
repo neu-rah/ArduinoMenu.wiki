@@ -1,5 +1,5 @@
 
-##Defining inputs
+## Defining inputs
 
 Menu inputs are regular streams that deliver some navigation special meaning characters.
 Therefore Serial is a candidate for input when constructing the central navigation object.
@@ -10,9 +10,9 @@ NAVROOT(nav,main_menu,MAX_DEPTH,Serial,out);
 
 To enable multiple inputs the chainStream can be used, see details on the [inputs wiki](https://github.com/neu-rah/ArduinoMenu/wiki/Input)
 
-##Defining outputs
+## Defining outputs
 
-###initialize output panels
+### initialize output panels
 ```c++
 const Menu::panel panels[] MEMMODE={{0,0,40,2}};
 Menu::navNode* nodes[sizeof(panels)/sizeof(Menu::panel)];//navNodes to store navigation status
@@ -27,7 +27,7 @@ A dynamic list (RAM) of navNode pointers with size equal to the number of panels
 
 Then we can build the panel list manager providing the location of both the static list and the dynamic ram space along with the list size (equal for both)
 
-###Define output devices
+### Define output devices
 
 ```c++
 Menu::idx_t serialTops[MAX_DEPTH];
@@ -44,7 +44,7 @@ With that we can initialize the menu device driver object usually by providing t
 
 Please note that menu device driver parameters depends on the driver itself, so each will require specific information. See the driver doc. for details.
 
-###Define outputs list
+### Define outputs list
 
 ```c++
 Menu::menuOut* const outputs[] MEMMODE={&outSerial,&outLCD};//list of output devices
@@ -82,7 +82,7 @@ Menu::outputsList out(NULL,0);
 
 here defining and **outputsList** name **out** with length zero.
 
-##Define central navigation object
+## Define central navigation object
 
 This object will control all navigation coordinating inputs and outputs lists along with a menu definition.
 
