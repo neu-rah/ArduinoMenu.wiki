@@ -174,3 +174,9 @@ where
 * **scrlUpCmd** N/A
 * **scrlDownCmd** N/A
 
+#### Example
+
+```c++
+nav.doNav(navCmd(idxCmd,1)); //hilite second option
+nav.doNav(navCmd(enterCmd)); //execute option
+```
