@@ -132,7 +132,7 @@ navRoot object uses an array of this object with size maxDepth.
 
 ## navCmd structure
 
-this structure represents a navigation command, it can be used to call navRoot::doCmd and drive the system programmatically.
+this structure represents a navigation command, it can be used to call *navRoot::doNav* and drive the system programmatically.
 
 ```c++
 struct navCmd {
@@ -173,3 +173,4 @@ where
 * **idxCmd** select option by index
 * **scrlUpCmd** N/A
 * **scrlDownCmd** N/A
+
