@@ -203,7 +203,7 @@ enumerated field, click and scroll to select value in place.
 
 enumerated field, click to change value
 
-##### choose
+### choose
 
 `public menuVariant<T>`
 
