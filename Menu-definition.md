@@ -80,6 +80,10 @@ char buf1[]="0x11";//the edit target buffer
 EDIT("Hex",buf1,hexNr,doNothing,noEvent,noStyle)
 ```
 
+**VALUEOBJ** allows mixing user allocated value objects with regular **VALUE** ones.
+
+This is to be used within SELECT, TOGGLE or CHOICE fields.
+
 **SELECT** - define variable value by selecting from an enumerated list of possible values. Click to start, select, click to end.
 
 SELECT(var.name, id, title, action, events mask, styles, value, value [, value ...])
