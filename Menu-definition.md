@@ -66,7 +66,7 @@ int pwm=0;
 FIELD(pwm,"Power","%",0,100,10,1,doNothing,noEvent,noStyle)
 ```
 
-**EDIT** - Text edit field, edits a zero terminated user buffer.
+**EDIT** - Text edit field, edits a zero terminated user buffer (v4.x).
 
 Each character position is validated by a string of allowed characters. The array of validating string can differ in length from the field, on that case only the needed entries are used or recurring entries can be used.
 
