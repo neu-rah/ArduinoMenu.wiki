@@ -1,7 +1,7 @@
 
 # ArduinoMenu Library 3.x/4.x Wiki
 
-4.x is only available on dev branch and has not matured to a stable version yet.
+*4.x is only available on dev branch and has not matured to a stable version yet.*
 
 ## Menu library basics
 
