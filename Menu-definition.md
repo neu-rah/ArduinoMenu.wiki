@@ -70,6 +70,14 @@ FIELD(pwm,"Power","%",0,100,10,1,doNothing,noEvent,noStyle)
 
 Each character position is validated by a string of allowed characters. The array of validating string can differ in length from the field, on that case only the needed entries are used or recurring entries can be used.
 
+```c++
+char* const hexDigit PROGMEM="0123456789ABCDEF";//allowed hexadecimal digits
+char* const hexNr[] PROGMEM={"0","x",hexDigit,hexDigit};//validators
+char buf1[]="0x11";//the edit target buffer
+...
+EDIT("Hex",buf1,hexNr,doNothing,noEvent,noStyle)
+```
+
 **SELECT** - define variable value by selecting from an enumerated list of possible values. Click to start, select, click to end.
 
 SELECT(var.name, id, title, action, events mask, styles, value, value [, value ...])
