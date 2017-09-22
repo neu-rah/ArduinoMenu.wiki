@@ -142,4 +142,4 @@ call the menu system to consider one given character as input
 ```c++
 inline void doOutput();
 ```
-verify the need of output and satisfy it.
+verify the need of output and satisfy it. This function also check user values for changes and reflects the changes by redrawing the values.
