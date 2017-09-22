@@ -25,6 +25,8 @@ The action function can send back some 'result' information to be interpreted by
 
 The option is anonymous because no variable representing this it will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
 
+**OBJ** - As option but using user allocated menu item
+
 ### Menu
 
 **MENU** - define a menu
@@ -63,6 +65,10 @@ int pwm=0;
 ...
 FIELD(pwm,"Power","%",0,100,10,1,doNothing,noEvent,noStyle)
 ```
+
+**EDIT** - Text edit field, edits a zero terminated user buffer.
+
+Each character position is validated by a string of allowed characters. The array of validating string can differ in length from the field, on that case only the needed entries are used or recurring entries can be used.
 
 **SELECT** - define variable value by selecting from an enumerated list of possible values. Click to start, select, click to end.
 
