@@ -108,7 +108,7 @@ see [output](https://github.com/neu-rah/ArduinoMenu/wiki/Output) and [initializa
 ### Navigation control
 All navigation is centrally controlled by a navigation root object
 
-the navigation root object holds the lists of inputs and outputs as well as a list layer navigation status aus. objects, used to navigate down on sub-menus and to preserve status when we navigate back.
+the navigation root object holds the lists of inputs and outputs as well as a list layer navigation status aux. objects, used to navigate down on sub-menus and to preserve status when we navigate back.
 Because this menu avoids dynamic memory allocation, we need to tell beforehand the maximum nested depth level, any sub-menu or choice/select field must count as one depth layer.
 
 see [navigation](https://github.com/neu-rah/ArduinoMenu/wiki/Navigation) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-central-navigation-object) for more details
