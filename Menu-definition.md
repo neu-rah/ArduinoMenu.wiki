@@ -80,7 +80,7 @@ char buf1[]="0x11";//the edit target buffer
 EDIT("Hex",buf1,hexNr,doNothing,noEvent,noStyle)
 ```
 
-**VALUEOBJ** allows mixing user allocated value objects with regular **VALUE** ones.
+**VALUEOBJ** allows mixing user allocated value objects with regular **VALUE** ones (v4.x).
 
 This is to be used within SELECT, TOGGLE or CHOICE fields.
 
