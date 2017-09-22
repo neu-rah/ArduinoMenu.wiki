@@ -70,6 +70,8 @@ FIELD(pwm,"Power","%",0,100,10,1,doNothing,noEvent,noStyle)
 
 Each character position is validated by a string of allowed characters. The array of validating string can differ in length from the field, on that case only the needed entries are used or recurring entries can be used.
 
+EDIT(label,target buffer,validators,action,events mask,styles)
+
 ```c++
 char* const hexDigit PROGMEM="0123456789ABCDEF";//allowed hexadecimal digits
 char* const hexNr[] PROGMEM={"0","x",hexDigit,hexDigit};//validators
