@@ -2,6 +2,7 @@
 
 Even being a non-block system, this menu still needs time slices to do IO.
 Some time critical parallel tasks, like updating direct wired 7-segment displays might experience some flicking while the menu is being used. This can be mitigated by starting with a suspended menu and by exiting the menu after it being used.
+
 More critical systems like steppers can prevent all menun IO by not calling the menu poll or IO functions, but for this cases a timer is recommended.
 
 ### Current navigation level controller
