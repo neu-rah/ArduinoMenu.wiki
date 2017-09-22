@@ -46,7 +46,7 @@ return a **prompt** object representing the current selected option
 on setup do:
 
 ```c++
-nav.idleOn();//this menu will start on idle state, press select to enter menu
+nav.idleOn(user_function);//this menu will start on idle state, press select to enter menu
 ```
 
 suspended menu will resume when pressing select.
