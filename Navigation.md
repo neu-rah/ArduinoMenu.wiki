@@ -29,7 +29,7 @@ A main menu with some sub-menus and multiple choice fields will have depth 2, pr
 
 **idleFunc sleepTask=NULL** user task when suspending menu, see idleOn / idleOff
 
-**navTarget* navFocus=NULL** shortcut for the current input target (selected element)
+**navTarget** navFocus=NULL** shortcut for the current input target (selected element)
 
 ### constructing
 
