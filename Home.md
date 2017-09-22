@@ -48,19 +48,35 @@ include this files as needed ex: `#include <menuIO/serialOut.h>`
 
 **menuIO/esp8266Out.h** - for esp8266 web output (experimental)
 
+**menuIO/htmlFmt.h** - experimental file (esp8266)
+
+**menuIO/jsFmt.h** - experimental, esp8266 javascript
+
 **menuIO/keyIn.h** - use generic buttons
+
+**menuIO/keyMapDef.h** - keymap definition aux file, you should not need to include this file
 
 **menuIO/lcdOut.h** - use Malpartida's LCD's drivers
 
 **menuIO/liquidCrystalOut.h** - standard LCD output
 
+**menuIO/PCF8574Out.h** - Arduino I²C LCD output (v4.x)
+
 **menuIO/serialOut.h** - use standard serial output.
 
 **menuIO/softKeyIn.h** - use generic buttons with software debounce
 
+**menuIO/SSD1306AsciiOut.h** - SSD1306 ASCII quick driver output
+
+**menuIO/tftOut.h** - Arduino TFT output (v4.x)
+
 **menuIO/u8g2Out.h** - use U8g² screen device.
 
 **menuIO/U8GLibOut.h** - use U8GLib screen device.
+
+**menuIO/U8x8Out.h** - U8G2/U8x8 text quick driver output. (v4.x)
+
+**menuIO/UCGLibOut.h** - UCGLib Color displays output. (v4.x)
 
 **menuIO/utftOut.h** - use utf screen device.
 
