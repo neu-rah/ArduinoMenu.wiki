@@ -19,7 +19,7 @@ This is efficient because the menu is not being polled and its completely inacti
 ### The easy way
 
 **Check the menu state** and do alternative tasks when menu exited.
-The alternative tasks are only executed when exiting from the main menu.
+The alternative tasks are only executed when exiting from the main menu or menu forced intro idle state.
 
 example:
 ```c++
