@@ -1,6 +1,6 @@
 ## Execute other tasks when menu is suspended.
 
-When exiting from the main menu, either with '/' escape or by selecting an exit option if available. The menu enter an idle state.
+When exiting from the main menu, either with '/' _escape_ or by selecting an _exit_ option if available. The menu enters an idle state.
 By default a blank screen doing nothing.
 
 **to return to menu again** press select or '*' key
