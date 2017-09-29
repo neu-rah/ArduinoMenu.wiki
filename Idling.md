@@ -61,3 +61,5 @@ Therefor it will be called at least 3 time per output device, one for each event
 call `idleOn()` to force menu into an idle state with the predefined idle function or `idleOn(myFunct)` for an alternative one.
 
 call `idleOff()` to resume
+
+_menu enters idle state on next poll_
