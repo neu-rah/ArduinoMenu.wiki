@@ -13,6 +13,7 @@ print_P(Serial,item.getText());
 
 #### `Print& operator<<(Print& o,prompt const &p)`
 
+**only available on beug mode**
 Stream to print menu items. dealing with all flash memory cares.
 
 ```c++
