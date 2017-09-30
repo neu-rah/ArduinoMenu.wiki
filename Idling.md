@@ -33,7 +33,7 @@ void loop() {
 
 ### The hard way
 
-**provide a your idling function** and do stuff inside it. This method is non blocking, if your function is non blocking and the alternative tasks are called when exiting from main menu.
+**provide an idling function** and do stuff inside it. This method is non blocking, if your function is non blocking and the alternative tasks are called when exiting from main menu.
 
 start by pointing your alternative idle function
 
