@@ -31,6 +31,8 @@ void loop() {
 }
 ```
 
+_The only disadvantage of this method is that you are responsible to update the multiple output devices, in case you are using them. Otherwise its just fine._
+
 ### The hard way
 
 **provide an idling function** and do stuff inside it. This method is non blocking, if your function is non blocking and the alternative tasks are called when exiting from main menu.
