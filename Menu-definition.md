@@ -25,7 +25,31 @@ The action function can send back some 'result' information to be interpreted by
 
 The option is anonymous because no variable representing this it will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
 
+**altOP** define options using a custom user objects class
+
+altOP(_classname_,_title_,_event handler_,_event mask_)
+
+example
+```c++
+//customizing a prompt look!
+//by extending the prompt class
+class altPrompt:public prompt {
+public:
+  altPrompt(constMEM promptShadow& p):prompt(p) {}
+  Used printTo(navRoot &root,bool sel,menuOut& out, idx_t idx,idx_t len,idx_t panelNr) override {
+    return out.printRaw("special prompt!",len);;
+  }
+};
+
+MENU(subMenu,"Sub-Menu",showEvent,anyEvent,noStyle
+  ,altOP(altPrompt,"",showEvent,anyEvent)
+  ,EXIT("<Back")
+);
+```
+
 **OBJ** - As option but using user allocated menu item
+
+OBJ(_object reference_)
 
 ### Menu
 
