@@ -121,7 +121,7 @@ true if the field edition is on fine tuning phase.
 
 a copy of the last edited value to detect external changes and signal changed to reflect the change back to the menu user.
 
-##### idx_t printTo(navRoot &root,bool sel,menuOut& out, idx_t idx,idx_t len) override;
+##### Used printTo(navRoot &root,bool sel,menuOut& out, idx_t idx,idx_t len) override;
 
 print this element on a menu output device
 
