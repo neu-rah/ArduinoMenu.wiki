@@ -33,6 +33,16 @@ A main menu with some sub-menus and multiple choice fields will have depth 2, pr
 
 **navTarget** navFocus=NULL** shortcut for the current input target (selected element)
 
+_new options added on version 4, they were on config options previously_
+
+**bool nav2D=false** not used
+
+**bool canExit=true** v4.0 moved from global options, signal if can exit from this `navRoot` into suspended mode.
+
+**bool useUpdateEvent=false** if false, when field value is changed use enterEvent instead.
+
+**idx_t inputBurst=1** limit of inputs that can be processed before output, nice for slow update output devices.
+
 ### constructing
 
 ```c++
@@ -67,9 +77,9 @@ _where:_
 
 **menuOut& printPath(menuOut& o) const** aux function, prints back-reference used on web interface.
 
-**void printMenu() const** ask output controller to draw the current menu
+**Used printMenu() const** ask output controller to draw the current menu
 
-**void printMenu(menuOut& o) const** printMenu on arbitrary menuOut device
+**Used printMenu(menuOut& o) const** printMenu on arbitrary menuOut device
 
 **void doInput(Stream& in)** process input from given stream
 
