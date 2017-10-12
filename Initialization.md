@@ -5,8 +5,10 @@ Menu inputs are regular streams that deliver some navigation special meaning cha
 Therefore Serial is a candidate for input when constructing the central navigation object.
 
 ```c++
-NAVROOT(nav,main_menu,MAX_DEPTH,Serial,out);
+serialIn in(Serial);//changed on version 4
+NAVROOT(nav,main_menu,MAX_DEPTH,in,out);
 ```
+_from version 4 serial is not accepted directly as an input, a serialIn object must be created to wrap it_
 
 To enable multiple inputs the chainStream can be used, see details on the [inputs wiki](https://github.com/neu-rah/ArduinoMenu/wiki/Input)
 
