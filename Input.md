@@ -9,7 +9,7 @@ With this utility we can have multiple input in parallel
 constructing a chain of streams:
 
 ```c++
-chainStream<N> name(Stream** chain)
+chainStream<N> name(menuIn** chain)
 ```
 
 _where:_
@@ -18,20 +18,30 @@ _where:_
 
 **name** object name
 
-**chain** and array of Stream pointers
+**chain** and array of menuIn pointers
 
 
 **_example:_**
 
 ```c++
-Stream const* myStreams[]={Serial,quadEncoder,encButton}
-chainStream<3> allStreams(myStreams)
+encoderIn<encA,encB> encoder;//simple quad encoder driver
+encoderInStream<encA,encB> encStream(encoder,4);// simple quad encoder fake Stream
+
+//a keyboard with only one key as the encoder button
+keyMap encBtn_map[]={{-encBtn,options->getCmdChar(enterCmd)}};//negative pin numbers use internal pull-up, on = low
+keyIn<1> encButton(encBtn_map);//1 is the number of keys
+
+serialIn serial(Serial);
+
+//input from the encoder + encoder button + serial
+menuIn* inputsList[]={&encStream,&encButton,&serial};
+chainStream<3> in(inputsList);//3 is the number of inputs
 ```
 
 this construction can be automated by the MENU_INPUTS macro
 
 ```c++
-MENU_INPUTS(name[,stream]);
+MENU_INPUTS(name[,&menuIn]);
 ```
 
 _where:_
@@ -41,7 +51,7 @@ _where:_
 **_example:_**
 
 ```c++
-MENU_INPUTS(in,&encStream,&encButton,&Serial);
+MENU_INPUTS(in,&encStream,&encButton,&serial);
 ```
 
 You can also use the chainStream utility to generate a NULL stream if you plan to use the system without stream input.
