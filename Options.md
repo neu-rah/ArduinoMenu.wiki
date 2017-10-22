@@ -87,7 +87,7 @@ the table is an array of 10 navCodes
 const navCodesDef myCodes={
   {noCmd,(char)0xff},
   {escCmd,'/'},
-  {enterCmd,'\*'},
+  {enterCmd,'*'},
   {upCmd,'+'},
   {downCmd,'-'},
   {leftCmd,'-'},
