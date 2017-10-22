@@ -7,6 +7,17 @@ Global `options` are just a pointer to **config** object, providing some customi
 
 A different object pointer can be provided at any time.
 
+#### V4.x options
+_valid from V4.0.7_
+
+```c++
+      char selectedCursor;//='>'; selected option text cursor
+      char disabledCursor;//='-'; disabled option text cursor
+      const navCodesDef &navCodes;//=defaultNavCodes; reference to existing navigation chars/commands table
+      bool invertFieldKeys;//global fields keys inversion flag (for code driven single input)
+```
+
+#### V3.x options
 ```c++
 struct config {
   char selectedCursor;//='>';
@@ -22,6 +33,18 @@ struct config {
 
 to provide new options:
 
+**on V4.x**
+
+```c++
+config myOptions('*','-',defaultNavCodes,false);
+
+void setup() {
+  options=&myOptions;//can customize options
+  //...
+}
+```
+
+**on V3.x**
 ```c++
 config myOptions(
   '>',//character used as cursor on enabled options
