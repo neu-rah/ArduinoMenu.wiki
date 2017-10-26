@@ -23,12 +23,32 @@ The alternative tasks are only executed when exiting from the main menu or menu 
 
 example:
 ```c++
+//on a device that uses poll
 void loop() {
   nav.poll();
   if (nav.sleepTask) {
     //do your update here...
   }
 }
+```
+
+```c++
+  //...
+  //on u8g2 or other devices that uses doInpu/doOutput instead of poll
+  nav.doInput()
+  if (nav.sleepTask) {
+    u8g2.firstPage();
+    do {
+      u8g2.setCursor(0, 15);
+      u8g2.print("suspended");
+    } while ( u8g2.nextPage() );
+  } else {
+    if (nav.changed(0)) {
+      u8g2.firstPage();
+      do nav.doOutput(); while(u8g2.nextPage());
+    }
+  }
+  //...
 ```
 
 _The only disadvantage of this method is that you are responsible to update the multiple output devices, in case you are using them. Otherwise its just fine._
