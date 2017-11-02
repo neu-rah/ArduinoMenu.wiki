@@ -17,6 +17,19 @@ _valid from V4.0.7_
       bool invertFieldKeys;//global fields keys inversion flag (for code driven single input)
 ```
 
+_**note:** some option have moved to other objects on v4.x.
+
+numValueInput moved to menuIn object
+
+navRoot extra options, previously on global options object
+
+```c++
+bool nav2D=false;//not used
+bool canExit=true;//v4.0 moved from global options
+bool useUpdateEvent=false;//if false, use enterEvent when field value is changed.
+idx_t inputBurst=1;//limit of inputs that can be processed before output
+```
+
 #### V3.x options
 ```c++
 struct config {
