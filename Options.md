@@ -17,7 +17,7 @@ _valid from V4.0.7_
       bool invertFieldKeys;//global fields keys inversion flag (for code driven single input)
 ```
 
-_**note:** some option have moved to other objects on v4.x.
+**note:** some option have moved to other objects on v4.x.
 
 numValueInput moved to menuIn object
 
