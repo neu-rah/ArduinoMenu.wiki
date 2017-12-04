@@ -1,6 +1,6 @@
 ## Menu definition macros
 
-**important** for fields (specially SELECT, CHOOSE, TOGGLE) the referred variable **must** be initialized with a valid value. Otherwise strange behavior can be observed.
+**important** for fields (specially SELECT, CHOOSE, TOGGLE), the referred variable **must** be initialized with a valid value. Otherwise strange behavior can be observed.
 
 ### Options
 
