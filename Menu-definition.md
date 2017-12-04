@@ -1,5 +1,7 @@
 ## Menu definition macros
 
+**important** for fields (specially SELECT, CHOOSE, TOGGLE) the referred variable **must** be initialized with a valid value. Otherwise strange behavior can be observed.
+
 ### Options
 
 This macros define read-only static menu structure (PROGMEM on system that support it).
