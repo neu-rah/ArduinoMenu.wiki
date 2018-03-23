@@ -3,11 +3,21 @@
 When exiting from the main menu, either with '/' _escape_ or by selecting an _exit_ option if available. The menu enters an idle state.
 By default a blank screen doing nothing.
 
-**to return to menu again** press select or '*' key
+**to return to menu again** press select or escape (keys: '*' or '/')
 
-Often you want to enter other tasks on that state. There are multiple methods of doing so.
+### Enter or exit sleep state by code command
 
-### The efficient way
+call `idleOn()` to force menu into an idle state with the predefined idle function or `idleOn(myFunct)` for an alternative one.
+
+call `idleOff()` to resume
+
+_menu enters idle state on next poll_
+
+### Handling idle task
+
+Often you want to enter other tasks on idle/sleep state. There are multiple methods of doing so.
+
+#### The efficient way
 
 **Just don't call the menu `poll` function**, clear the screen and use it for whatever purpose you desire.
 This is efficient because the menu is not being polled and its completely inactive.
@@ -15,8 +25,9 @@ This is efficient because the menu is not being polled and its completely inacti
 - This method can be used at any time and is independent of the menu state.
 - The menu state is preserved
 - Just start calling the `poll` function again to resume.
+- you have to manage input on your own and activate the menu again when needed
 
-### The easy way
+#### The easy way
 
 **Check the menu state** and do alternative tasks when menu exited.
 The alternative tasks are only executed when exiting from the main menu or menu forced intro idle state.
@@ -53,7 +64,7 @@ void loop() {
 
 _The only disadvantage of this method is that you are responsible to update the multiple output devices, in case you are using them. Otherwise its just fine._
 
-### The hard way
+#### The hard way
 
 **provide an idling function** and do stuff inside it. This method is non blocking, if your function is non blocking and the alternative tasks are called when exiting from main menu.
 
@@ -78,10 +89,10 @@ enum idleEvent {idleStart,idling,idleEnd};
 
 Therefor it will be called at least 3 time per output device, one for each event. On some devices that require redraw the idling event might repeat for each poll until exit.
 
-### The preemptive way
+If you have a task that needs constant attention, like drawing a clock on idle screen you can signal that with:
 
-call `idleOn()` to force menu into an idle state with the predefined idle function or `idleOn(myFunct)` for an alternative one.
+```c++
+nav.idleChanged=true;
+```
 
-call `idleOff()` to resume
-
-_menu enters idle state on next poll_
+somewhere inside your idle handler code. This will cause the menu system to call your idle function every poll with the event `idling`
