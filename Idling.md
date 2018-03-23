@@ -13,6 +13,13 @@ call `idleOff()` to resume
 
 _menu enters idle state on next poll_
 
+### Enter idle state by timeout
+
+Set `navRoot::timeOut` to the number of seconds of "inactivity" to auto enter idle state.
+
+The menu state is preserved.
+Inactivity is measured by output change (not input). This allows monitoring changing values.
+
 ### Handling idle task
 
 Often you want to enter other tasks on idle/sleep state. There are multiple methods of doing so.
