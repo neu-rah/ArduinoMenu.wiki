@@ -3,6 +3,10 @@
 When exiting from the main menu, either with '/' _escape_ or by selecting an _exit_ option if available. The menu enters an idle state.
 By default a blank screen doing nothing.
 
+This idle state can be called or activated by other methods.
+
+When using the menu API for idling functions it is also a way of providing user dialogues or alerts.
+
 **to return to menu again** press select or escape (keys: '*' or '/')
 
 ### Enter or exit sleep state by code command
@@ -11,18 +15,21 @@ call `idleOn()` to force menu into an idle state with the predefined idle functi
 
 call `idleOff()` to resume
 
-_menu enters idle state on next poll_
+menu enters idle state on next poll.
+
+menu state is preserved.
 
 ### Enter idle state by timeout
 
 Set `navRoot::timeOut` to the number of seconds of "inactivity" to auto enter idle state.
 
-The menu state is preserved.
 Inactivity is measured by output change (not input). This allows monitoring changing values.
+
+The menu state is preserved.
 
 ### Handling idle task
 
-Often you want to enter other tasks on idle/sleep state. There are multiple methods of doing so.
+Often you want to do other tasks on idle/sleep state. There are multiple methods of doing so.
 
 #### The efficient way
 
