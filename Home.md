@@ -1,8 +1,6 @@
 
 # ArduinoMenu Library 3.x/4.x Wiki
 
-*4.x is only available on dev branch and has not matured to a stable version yet.*
-
 ## Menu library basics
 
 This library is divided in parts to be included on your project as needed, this is a way of minimizing compile time. Be sure to include the needed parts.
