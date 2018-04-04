@@ -3,7 +3,7 @@
 
 ## Menu library basics
 
-This library is divided in parts to be included on your project as needed, this is a way of minimizing compile time. Be sure to include the needed parts.
+This library is divided in parts to be included on your project as needed, this is a way of minimizing compile time.
 
 Some examples of this wiki refer to some parts like the menu serial output driver. 
 
@@ -11,8 +11,8 @@ Parts are usually in `menuIO/...` folder. So be sure to include the needed parts
 
 The code is focused on lower resource profile.
 
-The menu is static constructed to allow PROGMEM usage.
-Meaning that construction is more complicated than dynamic menus
+The menu is static constructed to allow PROGMEM usage (PROGMEM only on avr devices).
+On other devices it can allocate all needed memory at compile time or use runtime dynamic allocated items, as preferred.
 
 The menu system does not store field variables, instead it uses references to variables already in your code, this makes integration easier and avoids translations and extra functions.
 
