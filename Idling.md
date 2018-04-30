@@ -19,6 +19,8 @@ menu enters idle state on next poll.
 
 menu state is preserved.
 
+Note: Also it is possible to call `exit()` method to enter the idle state.
+
 ### Enter idle state by timeout
 
 Set `navRoot::timeOut` to the number of seconds of "inactivity" to auto enter idle state.
