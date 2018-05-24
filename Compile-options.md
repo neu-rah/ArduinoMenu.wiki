@@ -1,4 +1,7 @@
-this options should be activated at compiler command line so that all files are influenced by it
+this options should be activated at compiler command line so that all files are influenced by them.
+Usually providing a `-D` compiler flag.
+
+ex: `-DMENU_IDLE_BKGND`
 
 ### MENU_USERAM
 
