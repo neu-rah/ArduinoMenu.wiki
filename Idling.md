@@ -33,6 +33,19 @@ The menu state is preserved.
 
 Often you want to do other tasks on idle/sleep state. There are multiple methods of doing so.
 
+### Idle background
+
+From version 4.7.2, if compiled with `MENU_IDLE_BKGND` defined, then the `idleTask` function is also called whenever on idle state with a user defined sleepTask.
+
+Inside the idleTask one can distinguish the case by checking if the sleepTask is the same as idleTask.
+
+ex:
+```c++
+nav.idleTask!=nav.sleepTask
+```
+
+this allows some common idle/sleep tasks to be performed when menu executing user defined sleep functions.
+
 #### The efficient way
 
 **Just don't call the menu `poll` function**, clear the screen and use it for whatever purpose you desire.
