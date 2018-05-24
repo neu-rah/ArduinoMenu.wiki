@@ -29,10 +29,6 @@ Inactivity is measured by output change (not input). This allows monitoring chan
 
 The menu state is preserved.
 
-### Handling idle task
-
-Often you want to do other tasks on idle/sleep state. There are multiple methods of doing so.
-
 ### Idle background
 
 From version 4.7.2, if compiled with `MENU_IDLE_BKGND` defined, then the `idleTask` function is also called whenever on idle state with a user defined sleepTask.
@@ -45,6 +41,10 @@ nav.idleTask!=nav.sleepTask
 ```
 
 this allows some common idle/sleep tasks to be performed when menu executing user defined sleep functions.
+
+### Handling idle task
+
+Often you want to do other tasks on idle/sleep state. There are multiple methods of doing so.
 
 #### The efficient way
 
