@@ -106,6 +106,16 @@ char buf1[]="0x11";//the edit target buffer
 EDIT("Hex",buf1,hexNr,doNothing,noEvent,noStyle)
 ```
 
+**edit operation:**  
+1 - first `*` -> enter field navigation use `+`/`-` to select character position
+2 - second `*` -> enter character edit use `+`/`-` to select character value
+3 - third `*` -> return to field navigation (1)
+4 - fourth `*` without changing position -> exit edit mode
+
+you can also use keyboard to enter characters, enter and escape keys recognized. I use a terminal that sends characters as they are typed (not buffered as arduino IDE monitor), it works better for menu iteration.
+
+If using arduino IDE serial monitor "No line ending" must be selected.
+
 **VALUEOBJ** allows mixing user allocated value objects with regular **VALUE** ones (v4.x).
 
 This is to be used within SELECT, TOGGLE or CHOICE fields.
