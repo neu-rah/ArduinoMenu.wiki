@@ -43,6 +43,8 @@ _new options added on version 4, they were on config options previously_
 
 **idx_t inputBurst=1** limit of inputs that can be processed before output, nice for slow update output devices.
 
+**bool useAccel=true** use numeric accelerators. Numeric keys (1-9) will jump to the respective menu element. Also disable accelerators print on devices that show them.
+
 ### constructing
 
 ```c++
