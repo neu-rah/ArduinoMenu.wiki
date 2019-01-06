@@ -1,5 +1,3 @@
-### WebMenu
-
 The library provides esp8266 drivers to serve the menu as a web-page, automating menu navigation and values input/output. The web-page uses Web-Sockets to update field values without refreshing the page, with a fall back of common web-link that will refresh the page when needed.
 
 There is also a JSON IO available for web-sockets and http.
@@ -15,7 +13,7 @@ _assuming `webmenu` is a device name._
 all above modes accept a menu path parameter to activate options, update fields or set navigation state.
 The same path control is available for web-sockets, with JSON output
 
-#### menu path
+## menu path
 
 the http `at` parameter or the websocket string sent should contain a menu path using character `/` as a separator.
 
@@ -27,7 +25,7 @@ the http `at` parameter or the websocket string sent should contain a menu path 
 - change value if it its a toggle option
 - ignored on other controls
 
-#### Setting values
+## Setting values
 
 lets say /0 is a toggle field, we can toggle it by calling its path, but we can also set it to enumerated values, lets say it has values "No"/"Yes", then:
 
@@ -41,7 +39,7 @@ web-sockets should send a null terminated string.
 
 while issuing menu requests a response is provided that can, depending on the output device, be translated to and html page or a JSON response.
 
-#### JSON Response
+## JSON Response
 
 This is an JSON output example for a menu root.
 
@@ -78,7 +76,7 @@ sub-menus display as single prompts and form a new menu page/state when activate
 
 **note:** Choose fields not yet implemented on web-page side.
 
-##### Menu prompts
+### Menu prompts
 
 all items have some common info with prompts
 
@@ -95,7 +93,7 @@ ex:
 [`.selStart`] cursor start, optional and not relevant for web  
 [`.selEnd`] cursor end, optional and not relevant for web  
 
-##### Fields
+### Fields
 
 ex:
 ```json
@@ -120,7 +118,7 @@ complements prompt info with:
 `.range` and object containing field boundaries and update info  
 `.unit` field unit text to draw after the field value  
 
-###### Field Range
+#### Field Range
 
 `.low` minimum value allowed, DO NOT SET OUTSIDE RANGE  
 `.high` maximum value  
@@ -138,7 +136,7 @@ complements prompt info with:
 `.text` current text value
 `.editCursor` _not important for web_
 
-##### Toggle/Select/Choose field
+### Toggle/Select/Choose field
 
 ex:
 ```json
@@ -156,7 +154,7 @@ complements prompt info with:
 `.value` the current field value text, the actual value is an index of options list  
 `.option` a list of possible value strings ordered by index, start at 0  
 
-##### Pad options
+### Pad options
 
 Pads are groups of options (sub-menus) that are drawn together as a single option
 
@@ -179,5 +177,4 @@ ex:
 ```
 
 they complement the prompt with:  
-`.pad` a list of prompts/fields 
-
+`.pad` a list of prompts/fields
