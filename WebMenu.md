@@ -17,8 +17,8 @@ The same path control is available for web-sockets, with JSON output
 
 the http `at` parameter or the websocket string sent should contain a menu path using character `/` as a separator.
 
-`/` menu main page (root)
-`/0` use first option
+`/` menu main page (root)  
+`/0` use first option  
 
 - if its a sub-menu, navigate into it, path can continue into submenus by separating indexes with `/` ex: `/0/1/3`
 - execute some action if its a regular prompt
