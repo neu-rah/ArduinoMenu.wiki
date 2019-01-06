@@ -4,7 +4,7 @@ There is also a JSON IO available for web-sockets and http.
 
 _assuming `webmenu` is a device name._
 
-`http://webmenu/` serves a static web page that can serve as a cover, you can customize this page.
+`http://webmenu/` serves a static web cover page, you can customize this page.
 
 `http://webmenu/menu?at=/` access the auto-generated menu pages, on this case the root.
 
