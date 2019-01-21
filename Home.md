@@ -86,7 +86,9 @@ include this files as needed ex: `#include <menuIO/serialOut.h>`
 
 **menuIO/utouchIn.h** - use touch input device.
 
-**menuIO/xmlFmt.h** - formater to write menu as xml, used by esp8266 web interface (experimental)
+**menuIO/xmlFmt.h** - formater to write menu as xml, used by esp8266 web interface
+
+**menuIO/jsonFmt.h** - formater to write menu as json, used by esp8266 web interface
 
 ### Menu structure
 
