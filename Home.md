@@ -54,7 +54,11 @@ include this files as needed ex: `#include <menuIO/serialOut.h>`
 
 **menuIO/keyIn.h** - use generic buttons
 
-**menuIO/keyMapDef.h** - keymap definition aux file, you should not need to include this file
+**menuIO/keyMapDef.h** - keymap definition aux file, _you should not need to include this file_
+
+**menuIO/altKeyIn.h** - use generic buttons and allows specification of PULL resistors.
+
+**menuIO/altKeyMapDef.h** - keymap definition aux file, _you should not need to include this file_
 
 **menuIO/lcdOut.h** - use Malpartida's LCD's drivers
 
