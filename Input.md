@@ -1,12 +1,10 @@
 ## Full automated input
 
-Input is normally done by reading a Stream, like the Serial. Menu input drivers are almost all build around the stream functionality, they all have a read and available functions like Serial. So anything that you can transform into a stream can be an input driver, provided that it uses the defined navigation characters.
+Input is normally done by reading a stream, like the Serial input. Menu input drivers are almost all built around the stream functionality, they all have a read and available functions like Serial. So anything that you can transform into a stream can be an input driver, provided that it uses the defined navigation characters.
 
-The library also provides the **_chainStream_** utility to concatenate multiple input streams into a single stream. In this case the next device is only read after the current input is exausted.
+The library also provides the **_chainStream_** utility to concatenate multiple input streams into a single stream. In this case the next device is only read after the current input is exhausted. With this utility we can have multiple inputs in parallel.
 
-With this utility we can have multiple input in parallel
-
-constructing a chain of streams:
+Constructing a chain of streams:
 
 ```c++
 chainStream<N> name(menuIn** chain)
