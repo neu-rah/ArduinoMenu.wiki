@@ -1,9 +1,9 @@
 ### Time critical systems
 
-Even being a non-block system, this menu still needs time slices to do IO.
-Some time critical parallel tasks, like updating direct wired 7-segment displays might experience some flicking while the menu is being used. This can be mitigated by starting with a suspended menu and by exiting the menu after it being used.
+Even though this is a non-blocking system, this menu still needs time slices to do IO.
+Some time critical parallel tasks, like updating direct wired 7-segment displays, might experience some flicking while the menu is being used. This can be mitigated by starting with a suspended menu and by exiting the menu after it has been used.
 
-More critical systems like steppers can prevent all menun IO by not calling the menu poll or IO functions, but for this cases a timer is recommended.
+More critical systems like steppers can prevent all menu IO by not calling the menu poll or IO functions, but for these cases a timer is recommended.
 
 ### Current navigation level controller
 ```c++
@@ -16,7 +16,7 @@ return a (navNode) navigation level controller object,  see navigation
 ```c++
 nav.active()
 ```
-returns a **menuNode** object, the menuNode is a menu prompt that can receive keys/comands and has an optional associated action.
+returns a **menuNode** object, the menuNode is a menu prompt that can receive keys/comands and has an optional associated action
 
 Can be a menu/sub-menu or any kind of field.
 
@@ -25,7 +25,7 @@ Can be a menu/sub-menu or any kind of field.
 nav.node().sel
 ```
 
-return the index of the selected option.
+return the index of the selected option
 
 ### Get option by index
 ```c++
@@ -49,9 +49,9 @@ on setup do:
 nav.idleOn(user_function);//this menu will start on idle state, press select to enter menu
 ```
 
-suspended menu will resume when pressing select.
+suspended menu will resume when pressing select
 
-Also you can have any other suspension method because the menu is executed only when one of it's IO function is called (poll/doInput/doOutput). So if not calling them.. there is no menu.
+Also you can have any other suspension method because the menu is executed only when one of its IO functions is called (poll/doInput/doOutput). So if it's not calling them, there is no menu.
 
 ### Prevent menu from exit
 
