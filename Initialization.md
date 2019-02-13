@@ -23,11 +23,10 @@ Menu::panelsList pList(panels,nodes,1);//a list of panels and nodes
 
 _We need:_
 
-A static list of panels placed on flash memory for describing the output area available for the menu system.
+* A static list of panels placed on flash memory for describing the output area available for the menu system.
+* A dynamic list (RAM) of navNode pointers with size equal to the number of panels (above just 1) for internal use of the panels system. The expression [sizeof(panels)/sizeof(Menu::panel)] calculates that size automatically.
 
-A dynamic list (RAM) of navNode pointers with size equal to the number of panels (above just 1) for internal use of the panels system. The expression [sizeof(panels)/sizeof(Menu::panel)] calculates that size automatically.
-
-Then we can build the panel list manager providing the location of both the static list and the dynamic ram space along with the list size (equal for both)
+Then we can build the panel list manager providing the location of both the static list and the dynamic RAM space along with the list size (equal for both).
 
 ### Define output devices
 
@@ -40,11 +39,7 @@ Menu::liquidCrystalOut outLCD(lcd,lcdTops,pList);
 
 This code initializes two output devices. 
 
-We need an array of **idx_t** (small integers) on ram with size equal to the max. allowed navigation depth. To be used by the navigation system but dedicated to each device.
-
-With that we can initialize the menu device driver object usually by providing the original arduino device driver and the list of small integers.
-
-Please note that menu device driver parameters depends on the driver itself, so each will require specific information. See the driver doc. for details.
+We need an array of **idx_t** (small integers) on RAM with size equal to the maximnum allowed navigation depth. To be used by the navigation system but dedicated to each device. With that we can initialize the menu device driver object usually by providing the original Arduino device driver and the list of small integers. Please note that menu device driver parameters depends on the driver itself, so each will require specific information. See the driver doc. for details.
 
 ### Define outputs list
 
@@ -53,7 +48,7 @@ Menu::menuOut* const outputs[] MEMMODE={&outSerial,&outLCD};//list of output dev
 Menu::outputsList out(outputs,2);//outputs list controller
 ```
 
-we need a static list of output pointers (menuOut*) to provide to the **outputList** controller along with the list size.
+We need a static list of output pointers (menuOut*) to provide to the **outputList** controller along with the list size.
 
 **Using macro**
 
@@ -72,9 +67,7 @@ MENU_OUTPUTS(simpleOut,MAX_DEPTH
 );
 ```
 
-if using this macro we have to have at least two outputs. The macro creates an outputs list named **simpleOut** on this case, you can refer to the given name when referring to this list.
-
-This macro defines both the outputs list and the needed menu output drivers, here just SERIAL_OUT(Serial) and NONE.
+If using this macro we have to have at least two outputs. The macro creates an outputs list named **simpleOut**. In this case you can refer to the given name when referring to this list. This macro defines both the outputs list and the needed menu output drivers, here just SERIAL_OUT(Serial) and NONE.
 
 if you need no outputs:
 
@@ -92,14 +85,14 @@ This object uses an array of aux objects that control each depth layer of the na
 
 At this moment there can only be one of such object in your code. It should be allocated **outside** your main, setup or loop functions.
 
-> If you feel this a serious constrain please let me know, its just an actual design option that can be changed with low RAM cost.
+> If you feel this a serious constraint please let me know, its just an actual design option that can be changed with low RAM cost.
 
 ```c++
 Menu::navNode nav_cursors[MAX_DEPTH];//aux objects to control each level of navigation
 Menu::navRoot nav(main_menu, nav_cursors, MAX_DEPTH-1, Serial, out);
 ```
 
-this construction can be replaced by the following macro:
+This construction can be replaced by the following macro:
 
 ```c++
 NAVROOT(nav,main_menu,MAX_DEPTH,in,out);
