@@ -1,12 +1,11 @@
 This page describes output objects, see [output initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-output-devices) for more details.
 
-# panels
+# Panels
 
-Menu output devices use a list of panels with at least one defined panel. A panel describes an output area within the output device, it can be a single panel occupying all the device or part of it, leaving some share space, or it may be a list of several panels.
+Menu output devices use a list of panels with at least one defined panel. A panel describes an output area within the output device, it can be a single panel occupying all the device or part of it, leaving some shared space, or it may be a list of several panels.
 
 Multiple panels allow preview of sub-menus or field option values if the output device has the __usePreview__ style.
-If there are more available panels then previous menus can be used to fill the navigation history on the free panels (left).
-The current menu used panel is between the history and the preview.
+If there are more available panels then previous menus can be used to fill the navigation history on the free panels (left). The current menu panel is between the history and the preview.
 
 ## Panel
 ```c++
@@ -25,13 +24,13 @@ public data members:
 
 **const panel* panels** an array of __panel__ structures.
 
-__navNode** nodes__ some ram space for dynamic navigation data, basically what node is at what panel. This is static allocated and delivered here for usage. MENU_OUTPUTS Macro automates this construction.
+__navNode** nodes__ some RAM space for dynamic navigation data, basically what node is at what panel. This is statically allocated and delivered here for usage. MENU_OUTPUTS Macro automates this construction.
 
 **const idx_t sz** number of panels
 
 **idx_t cur=0** current panel
 
-### construction
+### Construction
 
 ```c++
 panelsList(const panel panels[],navNode* nodes[],idx_t sz)
@@ -61,11 +60,11 @@ Specifies a set of output devices to construct a root navigation object.
 
 The menu system supports simultaneous output to a list of devices, allowing technical or debug alternatives.
 
-Most of this function members need not be called by the user, unless of course the user wishes to use the output driver to display messages or clear the screen.
+Most of the function members need not be called by the user, unless of course the user wishes to use the output driver to display messages or clear the screen.
 
 Because some devices require multiple pass drawing, messages are better handled by **alert**, see navRoot object.
 
-For headless menu (no output devices) we can use a zero length list for device output
+For headless menu (no output devices) we can use a zero length list for device output.
 
 example:
 ```c++
@@ -126,7 +125,7 @@ describes the output device attributes and or capabilities. Styles are binary ma
 * **none** use default
 * **redraw** device uses multiple pass redraw (ex: U8Glib 1)
 * **minimalRedraw** device can do partial screen updates. LCD's and TFT usually can, Serial can't.
-* **drawNumIndex** draw numeric index accelerators on this device, if true options from 1 to 9 are printed with the respective [index] at left.
+* **drawNumIndex** draw numeric index accelerators on this device. If true options from 1 to 9 are printed with the respective [index] at left.
 * **usePreview** use menu or options preview on next panel, if available.
 * **expandEnums** the last element of the enum, just for size control.
 
@@ -155,7 +154,7 @@ menuOut(idx_t *topsList,panelsList &pan,styles os=minimalRedraw)
 
 _where:_
 
-**topsList** ram area for dynamic navigation data with size equal to the number of panels
+**topsList** RAM area for dynamic navigation data with size equal to the number of panels
 
 **pan** a list of panels
 
