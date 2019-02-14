@@ -17,15 +17,11 @@ result goFun() {Serial.println("done!");return proceed;}
 OP("Go!",goFun,enterEvent)
 ```
 
-Creates an 'anonymous' option as a parent's menu element. This option is associated with an action function to be called according to elements mask.
+Creates an 'anonymous' option as a parent's menu element. This option is associated with an action function to be called according to element's mask.
 
-Prompt's are the menu basic structure, all other elements will share its properties. That is all can have a title, an action function and an event mask.
+Prompts are the menu basic structure; all other elements will share its properties. That is, all can have a title, an action function and an event mask.
 
-The action function will be called on every event occurrence.
-
-The action function can send back some 'result' information to be interpreted by the caller. The meaning of this result depends on the caller and it might ignore it.
-
-The option is anonymous because no variable representing this it will be created on your code. Therefor it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
+The action function will be called on every occurrence of an event in the event mask. The action function can send back some 'result' information to be interpreted by the caller. The meaning of this result depends on the caller and it might ignore it. The option is anonymous because no variable representing this it will be created in your code. Therefore it can only be accessible by indexing the menu that holds it, like menu[0] for indexing into the first option.
 
 **altOP** define options using a custom user objects class
 
@@ -112,9 +108,9 @@ EDIT("Hex",buf1,hexNr,doNothing,noEvent,noStyle)
 3 - third `*` -> return to field navigation (1)  
 4 - fourth `*` without changing position -> exit edit mode  
 
-you can also use keyboard to enter characters, enter and escape keys recognized. I use a terminal that sends characters as they are typed (not buffered as arduino IDE monitor), it works better for menu iteration.
+You can also use keyboard to enter characters, enter and escape keys recognized. I use a terminal that sends characters as they are typed (not buffered like the Arduino IDE monitor). It works better for menu iteration.
 
-If using arduino IDE serial monitor "No line ending" must be selected.
+If using Arduino IDE serial monitor "No line ending" must be selected.
 
 **VALUEOBJ** allows mixing user allocated value objects with regular **VALUE** ones (v4.x).
 
@@ -181,7 +177,7 @@ MENU(mainMenu,"Main menu",doNothing,noEvent,wrapStyle
 );
 ```
 
-Creates a static menu like structure enumerating all possible values of the associated varible.
+Creates a static menu-like structure enumerating all possible values of the associated variable.
 
 **SUBMENU** - include a menu as sub-menu or a SELECT|TOGGLE|CHOOSE field.
 
@@ -206,8 +202,6 @@ include a menu or menu like structure as element of the current menu.
 ```c++
 EXIT("<Back")
 ```
-
-
 
 Create an option that exits the current menu as default action.
 
@@ -255,7 +249,7 @@ when forming a mask of allowed events, as when defining menu elements.
 
 They **should not** be combined when sending navigation commands.
 
-## user commands
+## User commands
 
 These commands are for semi-automated mode. User code can call the navigation root with them.
 
