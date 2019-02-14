@@ -3,16 +3,11 @@
 
 ## Menu library basics
 
-This library is divided in parts to be included on your project as needed, this is a way of minimizing compile time.
-
-Some examples of this wiki refer to some parts like the menu serial output driver. 
-
-Parts are usually in `menuIO/...` folder. So be sure to include the needed parts.
+This library is divided in parts, such as device drivers, to be included on your project as needed, this is a way of minimizing compile time. Some examples of this wiki refer to some parts like the menu serial output driver. Parts are usually in `menuIO/...` folder. So be sure to include the parts needs to support your hardware and application.
 
 The code is focused on lower resource usage profile.
 
-The menu is statically constructed to allow PROGMEM usage (PROGMEM only on avr devices).
-On other devices it can allocate all needed memory at compile time or use runtime dynamic allocated items, as preferred.
+The menu is statically constructed to allow PROGMEM usage (PROGMEM only on avr devices). On other devices it can allocate all needed memory at compile time or use runtime dynamic allocated items, as preferred.
 
 The menu system does not store field variables; instead it uses references to variables already in your code. This makes integration easier and avoids translations and extra functions.
 
@@ -34,7 +29,7 @@ Store information about IO device. The root navigation needs access to them to d
 
 ### menuIO files
 
-include this files as needed ex: `#include <menuIO/serialOut.h>`
+include these files as needed, for example `#include <menuIO/serialOut.h>`
 
 **menuIO/adafruitGfxOut.h** - use Adafruit output devices.
 
