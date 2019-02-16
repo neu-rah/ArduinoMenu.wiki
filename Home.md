@@ -20,7 +20,7 @@ The root navigation object uses a set of navigation level controllers and deals 
 It also responds to commands and does navigation status by sending navigation commands to the navigation objects.
 
 #### Menu Structure
-This objects deal with the menu text and structure along with user iteration hooks.
+These objects deal with the menu text and structure along with user iteration hooks.
 
 #### IO Objects
 Store information about IO device. The root navigation needs access to them to do its job.
@@ -107,25 +107,24 @@ See [output](https://github.com/neu-rah/ArduinoMenu/wiki/Output) and [initializa
 ### Navigation control
 All navigation is centrally controlled by a navigation root object.
 
-The navigation root object holds the lists of inputs and outputs as well as a list layer navigation status auxilliary objects, used to navigate down on sub-menus and to preserve status when we navigate back.
-Because this menu avoids dynamic memory allocation, we need to tell beforehand the maximum nested depth level, any sub-menu or choice/select field must count as one depth layer.
+The navigation root object holds the lists of inputs and outputs as well as a list layer navigation status auxiliary object, used to navigate down on sub-menus and to preserve status when we navigate back.
+Because this menu avoids dynamic memory allocation, we need to tell beforehand the maximum nested depth level. Any sub-menu or choice/select field counts as one depth layer.
 
 See [navigation](https://github.com/neu-rah/ArduinoMenu/wiki/Navigation) and [initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-central-navigation-object) for more details.
 
 ### Menu execution
 
 The menu system depends on your code to call one of its functions to iterate the system.
-So if none is called the menu is not executing any IO and your code is free to use the IO devices.
+So if none is currently called the menu system is not executing any I/O and your code is free to use the I/O devices.
 Also if the menu system calls one of your functions as a result of iteration, then the menu will not be executing while your function does not return--unless of course you define some other interrupt-driven method that calls the menu meanwhile.
 
 Menu execution/iteration is done by using some API functions as members of the main navigation object (navRoot).
-
 One of these functions must be called regularly because the system just verifies if there is available input or output need and returns.
 
 ```c++
 void poll();
 ```
-the most simple and powerful menu execution function,it will deal with all IO driving the menu on a full automated mode.
+the most simple and powerful menu execution function, it deals with all I/O, driving the menu on a full automated mode.
 
 ```c++
 inline void doInput();
