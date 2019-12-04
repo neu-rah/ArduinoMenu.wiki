@@ -1,3 +1,9 @@
+### Hide menu titles
+
+`nav.showTitle=false`
+
+use on setup, assuming that navigation root object is `nav`. This is a dynamic property can be set at runtime (any time) and will hide titles for all menus on the root tree. Local menu setting can reverse this, either to hide or to show the title.
+
 ### Time critical systems
 
 Even though this is a non-blocking system, this menu still needs time slices to do IO.
