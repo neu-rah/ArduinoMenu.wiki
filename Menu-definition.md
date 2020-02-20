@@ -45,7 +45,19 @@ MENU(subMenu,"Sub-Menu",showEvent,anyEvent,noStyle
 );
 ```
 
-**OBJ** - As option but using user allocated menu item
+**altFIELD** - same as FIELD but allows specifying an user object to be constructed and used
+
+this macro is for using custom print and/or custom input menu fields
+
+and example of alternative field is the custom decimal places print `decPlaces<3>::menuField`
+
+```c++
+altFIELD(decPlaces<3>::menuField,test,"Test","%",0,100,1,0.001,showEvent,anyEvent,wrapStyle)
+```
+
+it allows adjusting decimal places print for numeric fields
+
+**OBJ** - Same as option but using user allocated menu item
 
 OBJ(_object reference_)
 
