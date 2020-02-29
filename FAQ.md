@@ -1,3 +1,10 @@
+### Invert navigation direction on numeric fields
+
+`options->invertFieldKeys`
+
+Up command increases the selected item index, if you are using buttons or custom navigation you might have to switch up/down commands for them to make sense from your input perspective. However some input methods require numeric field values to increase/decrease in reverse order. In that case you can set 
+`options->invertFieldKeys` to either true or false to match your expectations.
+
 ### Hide menu titles
 
 `nav.showTitle=false`
