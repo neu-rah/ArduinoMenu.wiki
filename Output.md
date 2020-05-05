@@ -8,12 +8,12 @@ each color table line is in the format:
 ```
 lines are:
 ```text
-bgColor
-fgColor
-valColor
-unitColor
-cursorColor
-titleColor
+bgColor - normal background colors
+fgColor - normal foreground color
+valColor - values color
+unitColor - numeric field unit color
+cursorColor - cursor color
+titleColor - menu title color
 ```
 
 # Panels
