@@ -1,5 +1,21 @@
 This page describes output objects, see [output initialization](https://github.com/neu-rah/ArduinoMenu/wiki/Initialization#define-output-devices) for more details.
 
+#color tables
+
+each color table line is in the format:
+```c++
+ {{disabled normal,disabled selected},{enabled normal,enabled selected, enabled editing}}
+```
+lines are:
+```text
+bgColor
+fgColor
+valColor
+unitColor
+cursorColor
+titleColor
+```
+
 # Panels
 
 Menu output devices use a list of panels with at least one defined panel. A panel describes an output area within the output device, it can be a single panel occupying all the device or part of it, leaving some shared space, or it may be a list of several panels.
