@@ -3,7 +3,7 @@ This page describes output objects, see [output initialization](https://github.c
 #color tables
 
 each color table line is in the format:
-```c++
+```text
  {{disabled normal,disabled selected},{enabled normal,enabled selected, enabled editing}}
 ```
 lines are:
