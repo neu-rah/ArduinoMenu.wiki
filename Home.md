@@ -41,6 +41,8 @@ include these files as needed, for example `#include <menuIO/serialOut.h>`
 
 **menuIO/encoderIn.h** - use generic encoder
 
+**menuIO/rotaryEventIn.h** - use generic rotary/button input (example with QDEC and AceButton easing encoder and button handling/debouncing)
+
 **menuIO/esp8266Out.h** - for ESP8266 web output (experimental)
 
 **menuIO/htmlFmt.h** - experimental file (ESP8266)
