@@ -175,7 +175,7 @@ Creates a menu-like structure enumerating all possible values of the associated 
 CHOOSE(var.name, id, title, action, event mask, styles, value, value [,value ...])
 
 ```c++
-int chooseTest=-1;//some variable used by your code (not necessarily an int)
+int chooseTest=1;//some variable used by your code (not necessarily an int)
 CHOOSE(chooseTest,chooseMenu,"Choose",doNothing,noEvent,noStyle
   ,VALUE("First",1,doNothing,noEvent)
   ,VALUE("Second",2,doNothing,noEvent)
